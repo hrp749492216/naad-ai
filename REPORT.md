@@ -1,6 +1,6 @@
 # Naad AI benchmark on one RTX 5090
 
-Hari Raman Pokhrel · December 8, 2026 · [Reproduction guide](REPRODUCE.md) · [Printable report](PriMock57-RTX-5090-Benchmark.pdf)
+Hari Raman Pokhrel · December 8, 2026 · [Reproduction guide](REPRODUCE.md) · [Verified rerun](REPRODUCE.md#verification-on-the-rtx-5090) · [Printable report](PriMock57-RTX-5090-Benchmark.pdf)
 
 **Cohere Transcribe 2 had lower overall word error rate than MedASR on all 57 PriMock57 visits.** It also made fewer errors on glossary terms and medication names across the corpus. This is why Naad AI uses Cohere to transcribe mock consultations.
 

@@ -51,3 +51,13 @@ Run these after the benchmark. Training checks the original model's error counts
 ## Existing local inputs
 
 Set `NAAD_DATASET` to a prepared PriMock57 checkout and `NAAD_MODELS` to a directory containing the three pinned snapshot directories named by full revision. To reuse compatible environments, point `NAAD_BASE_PYTHON` and `NAAD_COHERE_PYTHON` at their Python executables. The scribe command needs Cohere, Nemotron, and the local Ollama model. The benchmark additionally needs MedASR and PriMock57. Original packages and the Cohere Transformers commit are pinned in [baseline requirements](requirements/baseline.txt) and [Cohere requirements](requirements/cohere.txt).
+
+## Verification on the RTX 5090
+
+The packaged benchmark ran from empty prediction folders on all 57 visits. It reused the pinned recordings, model snapshots, and Python environments from the original experiment. Both models reproduced the historical overall and medical error counts. The original diarizer again scored 24.34% strict DER, and all 57 drafts completed.
+
+A separate installation fetched PriMock57 and the model snapshots from their publishers and installed the pinned Python environments. From a public GitHub clone, the single-file command processed one complete stereo visit. Its words, speaker intervals, and SOAP draft matched the batch output for that visit. Setup verified the Ollama manifest against the locally served model.
+
+Repeating four-epoch training gave 6.20% day-5 DER at threshold 0.50, compared with the historical 6.19%. In the longer replay, epochs 9 and 11 were selected in different runs, each at 5.39% validation DER when rounded. That variation matters when interpreting a difference of a few hundredths of a percentage point.
+
+The public external runner processed all nine AfriSpeech visits, both LDC clips, and all 272 Fareez interviews using the newly trained model. At threshold 0.50, its strict DER was 30.01% on AfriSpeech and 38.78% on the LDC clips. Its Fareez word-point accuracy was 98.90%. Independently rescoring the archived predictions reproduced both original external summary tables. [Machine-readable verification results](published/replay.json)

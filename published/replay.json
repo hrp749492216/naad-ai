@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-08",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "core_code_commit": "1834ebc",
+  "public_install_commit": "8ace546",
+  "primock57": {
+    "visits": 57,
+    "paired_wer_wins_cohere": 57,
+    "medical_error_counts_by_visit_match_archive": true,
+    "speech": {
+      "cohere": {
+        "overall_wer": 0.11524529628978372,
+        "medical_wer": 0.09116022099447514,
+        "medications_wer": 0.26639344262295084,
+        "inference_s": 66.25278606303618
+      },
+      "medasr": {
+        "overall_wer": 0.6184983295234746,
+        "medical_wer": 0.429097605893186,
+        "medications_wer": 0.5942622950819673,
+        "inference_s": 15.697431572916685
+      }
+    },
+    "pipeline": {
+      "visits": 57,
+      "median_pipeline_s": 3.9199135289964033,
+      "median_notes_s": 2.425380357002723,
+      "strict_der": 0.24335238047429164,
+      "mean_rouge_l_f1": 0.17797482684859972,
+      "length_limited": 0,
+      "digest": "7c9577954411d13ae9d9f489699b5b4fd516c767277222f25a1a57445feea42e"
+    }
+  },
+  "four_epoch_retraining": {
+    "selected_epoch": 4,
+    "stock_default_der": 0.25667760018217145,
+    "tuned_default_der": 0.06203356928408891,
+    "fit_seconds": 28.654857854009606,
+    "wall_seconds": 59.99397890300315
+  },
+  "sixteen_epoch_retraining": {
+    "selected_epoch": 9,
+    "validation_der": 0.05392378801859164,
+    "validated_checkpoint_visits": 10
+  },
+  "standalone": {
+    "visit": "day1_consultation01",
+    "input": "stereo float WAV",
+    "same_waveform_words_speaker_intervals_and_soap_as_batch": true
+  },
+  "external": {
+    "archived_timing_and_word_point_scores_reproduced": true,
+    "new_checkpoint_default_strict_der": {
+      "AfriSpeech / original_default": 0.3509499913288005,
+      "AfriSpeech / tuned_default": 0.30011062709009595,
+      "DIHARD_LDC_samples / original_default": 0.08341691399720243,
+      "DIHARD_LDC_samples / tuned_default": 0.387814280353427
+    },
+    "new_checkpoint_fareez_word_point_accuracy": {
+      "original_default": 0.9965956373723364,
+      "tuned_default": 0.9890303870886396
+    }
+  }
+}
