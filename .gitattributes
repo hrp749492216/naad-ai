@@ -1,0 +1,2 @@
+# The last TSV column can be empty and still needs its preceding tab.
+*.tsv whitespace=-blank-at-eol

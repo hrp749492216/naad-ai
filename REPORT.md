@@ -41,7 +41,7 @@ In a separate experiment, recording days 1–3 supplied 35 training visits, day 
 
 Fine-tuning reduced strict DER by 19.48 percentage points, primarily by detecting more annotated speech. It also increased false alarms. The original model's 25.67% here describes the day-5 subset. Its 24.3% above describes all 57 visits.
 
-Four epochs took 30.4 seconds of training, or 59.6 seconds from data preparation through test scoring with data and weights already on the workstation. Training used 24-second windows, batch size four, and a learning rate of 0.000002. Recording-day separation can still allow a clinician to appear in multiple splits. The original 57 drafts used the pretrained diarizer. [Training script](finetune/train.py) · [Test error counts](published/diarization.json)
+Four epochs took 30.4 seconds of training, or 59.6 seconds from data preparation through test scoring with data and weights already on the workstation. Training used 24-second windows, batch size four, and a learning rate of 0.000002. Recording-day separation can still allow a clinician to appear in multiple splits. The original 57 drafts used the pretrained diarizer. [Training script](finetune/train.py) · [Split by visit](published/training/split.json) · [Test error counts](published/diarization.json) · [Results by test visit](published/training/test-by-visit.csv)
 
 A later 16-epoch replay reached its lowest validation DER at epoch 11 (5.39%) at a fixed 0.60 threshold. Epoch 5 already reached 5.41%. These are validation results on ten visits. The external tests used the four-epoch checkpoint and showed that the benefit varied by dataset. [Epoch-by-epoch results](published/epochs/Epoch-comparison.md) · [External evaluation](external/README.md)
 
