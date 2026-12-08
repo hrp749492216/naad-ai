@@ -1,0 +1,209 @@
+category	term	accepted_alternatives
+medicine	acetaminophen	
+medicine	aleve	
+medicine	amlodipine	
+medicine	amoxicillin	amoxycillin
+medicine	aspirin	
+medicine	bactroban	
+medicine	betnovate	
+medicine	bisoprolol	
+medicine	cetirizine	
+medicine	cetraben	
+medicine	chlorphenamine	
+medicine	clenil	
+medicine	clindamycin	
+medicine	co-codamol	cocodamol
+medicine	codeine	
+medicine	dioralyte	diarolyte
+medicine	diprobase	
+medicine	diprovate	
+medicine	epipen	epi pen
+medicine	fexofenadine	
+medicine	furosemide	frusemide
+medicine	hydrocortisone	
+medicine	ibuprofen	ibuprofens
+medicine	implanon	
+medicine	lemsip	
+medicine	lexapro	
+medicine	lisinopril	
+medicine	loratadine	
+medicine	losartan	
+medicine	mebeverine	
+medicine	melatonin	
+medicine	metformin	
+medicine	methotrexate	
+medicine	metoprolol	
+medicine	microgynon	
+medicine	morphine	
+medicine	naproxen	
+medicine	nitrofurantoin	
+medicine	nurofen	
+medicine	paracetamol	paracetamols|paracetemol
+medicine	penicillin	
+medicine	piriton	
+medicine	rennie	rennies
+medicine	salbutamol	
+medicine	seroxat	
+medicine	sertraline	
+medicine	thyroxine	
+medicine	trimethoprim	
+medicine	ventolin	
+medicine	xanax	
+clinical word	abdominal	
+clinical word	aerosinusitis	
+clinical word	airway	airways
+clinical word	allergen	allergens
+clinical word	allergic	
+clinical word	allergy	allergies
+clinical word	anaemia	anemia
+clinical word	analgesia	
+clinical word	anaphylactic	
+clinical word	anaphylaxis	
+clinical word	angina	
+clinical word	antibiotic	antibiotics
+clinical word	antibody	antibodies
+clinical word	antihistamine	antihistamines|anti histamine|anti histamines
+clinical word	artery	arteries
+clinical word	arthritis	
+clinical word	asthma	asthmas|athsma
+clinical word	asthmatic	
+clinical word	asymmetry	
+clinical word	autoimmune	auto immune
+clinical word	bacterial	
+clinical word	bicarbonate	
+clinical word	bladder	
+clinical word	blanching	
+clinical word	bursitis	
+clinical word	cancer	cancers
+clinical word	carotid	
+clinical word	cartilage	
+clinical word	cholesterol	
+clinical word	colon	
+clinical word	congestion	
+clinical word	constipation	
+clinical word	contraception	
+clinical word	contraceptive	contraceptives
+clinical word	cystitis	
+clinical word	dehydration	
+clinical word	dengue	
+clinical word	depression	
+clinical word	dermal	
+clinical word	dermatitis	
+clinical word	diabetes	
+clinical word	diabetic	diabetics
+clinical word	diarrhoea	diarrhea
+clinical word	diuretic	diuretics
+clinical word	eardrum	eardrums|ear drum|ear drums
+clinical word	ecg	e c g
+clinical word	echocardiogram	echocardiograms
+clinical word	eczema	
+clinical word	emollient	emollients
+clinical word	exacerbation	exacerbations
+clinical word	fatigue	
+clinical word	gait	
+clinical word	gastroenteritis	
+clinical word	gout	
+clinical word	hayfever	hay fever
+clinical word	heartburn	heart burn
+clinical word	hepatitis	
+clinical word	hrt	h r t
+clinical word	hypertension	
+clinical word	hyperthyroid	
+clinical word	hyperthyroidism	
+clinical word	hypothyroid	
+clinical word	hypothyroidism	hypothroidism
+clinical word	ibs	i b s
+clinical word	indigestion	
+clinical word	inflammation	
+clinical word	inhaler	inhalers
+clinical word	inspiratory	
+clinical word	intubation	
+clinical word	ischaemic	ischemic
+clinical word	labyrinthitis	
+clinical word	lasik	
+clinical word	ligament	ligaments
+clinical word	lyme	lymes
+clinical word	lupus	
+clinical word	malaria	
+clinical word	meningitis	
+clinical word	menstrual	
+clinical word	migraine	migraines
+clinical word	mucus	
+clinical word	nausea	
+clinical word	neurofibromatosis	
+clinical word	neurological	
+clinical word	neurology	
+clinical word	nkda	n k d a
+clinical word	osteoarthritis	osteo arthritis
+clinical word	osteoporosis	
+clinical word	ovarian	
+clinical word	palpitation	palpitations
+clinical word	palsy	
+clinical word	phlegm	
+clinical word	pneumonia	
+clinical word	polyp	polyps
+clinical word	probiotic	probiotics
+clinical word	prophylactic	
+clinical word	psychiatric	
+clinical word	rehydration	
+clinical word	reflux	
+clinical word	respiratory	
+clinical word	rheumatoid	
+clinical word	rheumatological	
+clinical word	rheumatology	
+clinical word	sclerosis	
+clinical word	seizure	seizures
+clinical word	septic	
+clinical word	sinus	sinuses
+clinical word	sle	s l e
+clinical word	sputum	
+clinical word	steroid	steroids
+clinical word	steroidal	
+clinical word	stethoscope	
+clinical word	stridor	
+clinical word	stroke	strokes
+clinical word	thyroid	thyroids
+clinical word	tia	tias|t i a
+clinical word	tinnitus	
+clinical word	tonsil	tonsils
+clinical word	tuberculosis	
+clinical word	tumour	tumor|tumors|tumours
+clinical word	ultrasound	ultrasounds
+clinical word	urinary	
+clinical word	urination	
+clinical word	uti	utis|u t i
+clinical word	vaccination	vaccinations
+clinical word	vaginal	
+clinical word	viral	
+clinical word	wheezing	
+clinical phrase	allergic reaction	allergic reactions
+clinical phrase	anti-inflammatory	anti inflammatory|anti inflammatories|anti-inflammatories|antiinflammatory
+clinical phrase	bell's palsy	bell palsy
+clinical phrase	blood clot	blood clots
+clinical phrase	blood pressure	blood pressures
+clinical phrase	blood test	blood tests
+clinical phrase	chest infection	chest infections
+clinical phrase	chest pain	chest pains
+clinical phrase	cluster headache	cluster headaches
+clinical phrase	ear infection	ear infections
+clinical phrase	heart attack	heart attacks
+clinical phrase	heart failure	
+clinical phrase	heart rate	heart rates
+clinical phrase	high blood pressure	
+clinical phrase	irritable bowel syndrome	
+clinical phrase	ischemic heart disease	ischaemic heart disease
+clinical phrase	multiple sclerosis	
+clinical phrase	oral rehydration salts	oral rehydration salt
+clinical phrase	peak flow	peak flows
+clinical phrase	pins and needles	
+clinical phrase	rheumatoid arthritis	
+clinical phrase	shortness of breath	
+clinical phrase	side effect	side effects
+clinical phrase	tension headache	tension headaches
+clinical phrase	transient ischaemic attack	transient ischemic attack
+clinical phrase	type two diabetes	type 2 diabetes
+clinical phrase	type one diabetes	type 1 diabetes
+clinical phrase	urinary tract infection	urinary tract infections
+clinical phrase	urine sample	urine samples
+clinical phrase	urine test	urine tests
+clinical phrase	x-ray	x ray|x rays|xray|xrays

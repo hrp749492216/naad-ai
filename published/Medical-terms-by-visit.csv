@@ -1,0 +1,571 @@
+visit,scope,model,reference_mentions,predicted_mentions,substitutions,deletions,insertions,errors,context_matches
+day1_consultation01,Medical words,cohere,16,15,0,1,0,1,15
+day1_consultation01,Medical words,medasr,16,10,0,6,0,6,10
+day1_consultation01,Named medicines,cohere,2,1,0,1,0,1,1
+day1_consultation01,Named medicines,medasr,2,0,0,2,0,2,0
+day1_consultation01,Clinical words,cohere,14,14,0,0,0,0,14
+day1_consultation01,Clinical words,medasr,14,10,0,4,0,4,10
+day1_consultation01,Clinical phrases,cohere,0,0,0,0,0,0,0
+day1_consultation01,Clinical phrases,medasr,0,0,0,0,0,0,0
+day1_consultation01,All terms including phrases,cohere,16,15,0,1,0,1,15
+day1_consultation01,All terms including phrases,medasr,16,10,0,6,0,6,10
+day1_consultation02,Medical words,cohere,29,25,0,4,0,4,25
+day1_consultation02,Medical words,medasr,29,15,0,14,0,14,15
+day1_consultation02,Named medicines,cohere,3,1,0,2,0,2,1
+day1_consultation02,Named medicines,medasr,3,2,0,1,0,1,2
+day1_consultation02,Clinical words,cohere,26,24,0,2,0,2,24
+day1_consultation02,Clinical words,medasr,26,13,0,13,0,13,13
+day1_consultation02,Clinical phrases,cohere,0,0,0,0,0,0,0
+day1_consultation02,Clinical phrases,medasr,0,0,0,0,0,0,0
+day1_consultation02,All terms including phrases,cohere,29,25,0,4,0,4,25
+day1_consultation02,All terms including phrases,medasr,29,15,0,14,0,14,15
+day1_consultation03,Medical words,cohere,27,26,0,2,1,3,25
+day1_consultation03,Medical words,medasr,27,9,0,18,0,18,9
+day1_consultation03,Named medicines,cohere,5,5,0,0,0,0,5
+day1_consultation03,Named medicines,medasr,5,2,0,3,0,3,2
+day1_consultation03,Clinical words,cohere,22,21,0,2,1,3,20
+day1_consultation03,Clinical words,medasr,22,7,0,15,0,15,7
+day1_consultation03,Clinical phrases,cohere,1,1,0,0,0,0,1
+day1_consultation03,Clinical phrases,medasr,1,1,0,0,0,0,1
+day1_consultation03,All terms including phrases,cohere,28,27,0,2,1,3,26
+day1_consultation03,All terms including phrases,medasr,28,10,0,18,0,18,10
+day1_consultation04,Medical words,cohere,14,15,0,0,1,1,14
+day1_consultation04,Medical words,medasr,14,12,0,2,0,2,12
+day1_consultation04,Named medicines,cohere,4,4,0,0,0,0,4
+day1_consultation04,Named medicines,medasr,4,2,0,2,0,2,2
+day1_consultation04,Clinical words,cohere,10,11,0,0,1,1,10
+day1_consultation04,Clinical words,medasr,10,10,0,0,0,0,10
+day1_consultation04,Clinical phrases,cohere,2,2,0,0,0,0,2
+day1_consultation04,Clinical phrases,medasr,2,2,0,0,0,0,2
+day1_consultation04,All terms including phrases,cohere,16,17,0,0,1,1,16
+day1_consultation04,All terms including phrases,medasr,16,14,0,2,0,2,14
+day1_consultation05,Medical words,cohere,14,15,0,0,1,1,13
+day1_consultation05,Medical words,medasr,14,8,0,6,0,6,8
+day1_consultation05,Named medicines,cohere,7,7,0,0,0,0,6
+day1_consultation05,Named medicines,medasr,7,4,0,3,0,3,4
+day1_consultation05,Clinical words,cohere,7,8,0,0,1,1,7
+day1_consultation05,Clinical words,medasr,7,4,0,3,0,3,4
+day1_consultation05,Clinical phrases,cohere,0,0,0,0,0,0,0
+day1_consultation05,Clinical phrases,medasr,0,0,0,0,0,0,0
+day1_consultation05,All terms including phrases,cohere,14,15,0,0,1,1,13
+day1_consultation05,All terms including phrases,medasr,14,8,0,6,0,6,8
+day1_consultation06,Medical words,cohere,17,12,0,5,0,5,12
+day1_consultation06,Medical words,medasr,17,11,1,6,0,7,10
+day1_consultation06,Named medicines,cohere,7,2,0,5,0,5,2
+day1_consultation06,Named medicines,medasr,7,4,1,3,0,4,3
+day1_consultation06,Clinical words,cohere,10,10,0,0,0,0,10
+day1_consultation06,Clinical words,medasr,10,7,0,3,0,3,7
+day1_consultation06,Clinical phrases,cohere,16,17,0,0,1,1,16
+day1_consultation06,Clinical phrases,medasr,16,12,0,4,0,4,12
+day1_consultation06,All terms including phrases,cohere,33,29,0,5,1,6,28
+day1_consultation06,All terms including phrases,medasr,33,23,1,10,0,11,22
+day1_consultation07,Medical words,cohere,17,15,0,3,1,4,14
+day1_consultation07,Medical words,medasr,17,5,0,12,0,12,5
+day1_consultation07,Named medicines,cohere,6,3,0,3,0,3,3
+day1_consultation07,Named medicines,medasr,6,1,0,5,0,5,1
+day1_consultation07,Clinical words,cohere,11,12,0,0,1,1,11
+day1_consultation07,Clinical words,medasr,11,4,0,7,0,7,4
+day1_consultation07,Clinical phrases,cohere,4,4,0,0,0,0,4
+day1_consultation07,Clinical phrases,medasr,4,3,0,1,0,1,3
+day1_consultation07,All terms including phrases,cohere,21,19,0,3,1,4,18
+day1_consultation07,All terms including phrases,medasr,21,8,0,13,0,13,8
+day1_consultation08,Medical words,cohere,19,18,0,1,0,1,18
+day1_consultation08,Medical words,medasr,19,9,0,10,0,10,9
+day1_consultation08,Named medicines,cohere,4,3,0,1,0,1,3
+day1_consultation08,Named medicines,medasr,4,1,0,3,0,3,1
+day1_consultation08,Clinical words,cohere,15,15,0,0,0,0,15
+day1_consultation08,Clinical words,medasr,15,8,0,7,0,7,8
+day1_consultation08,Clinical phrases,cohere,0,0,0,0,0,0,0
+day1_consultation08,Clinical phrases,medasr,0,0,0,0,0,0,0
+day1_consultation08,All terms including phrases,cohere,19,18,0,1,0,1,18
+day1_consultation08,All terms including phrases,medasr,19,9,0,10,0,10,9
+day1_consultation09,Medical words,cohere,19,19,0,0,0,0,19
+day1_consultation09,Medical words,medasr,19,13,0,6,0,6,13
+day1_consultation09,Named medicines,cohere,4,4,0,0,0,0,4
+day1_consultation09,Named medicines,medasr,4,3,0,1,0,1,3
+day1_consultation09,Clinical words,cohere,15,15,0,0,0,0,15
+day1_consultation09,Clinical words,medasr,15,10,0,5,0,5,10
+day1_consultation09,Clinical phrases,cohere,1,1,0,0,0,0,1
+day1_consultation09,Clinical phrases,medasr,1,1,0,0,0,0,1
+day1_consultation09,All terms including phrases,cohere,19,19,0,0,0,0,19
+day1_consultation09,All terms including phrases,medasr,19,13,0,6,0,6,13
+day1_consultation10,Medical words,cohere,20,21,0,0,1,1,20
+day1_consultation10,Medical words,medasr,20,13,0,7,0,7,13
+day1_consultation10,Named medicines,cohere,4,5,0,0,1,1,4
+day1_consultation10,Named medicines,medasr,4,3,0,1,0,1,3
+day1_consultation10,Clinical words,cohere,16,16,0,0,0,0,16
+day1_consultation10,Clinical words,medasr,16,10,0,6,0,6,10
+day1_consultation10,Clinical phrases,cohere,3,3,0,0,0,0,3
+day1_consultation10,Clinical phrases,medasr,3,1,0,2,0,2,1
+day1_consultation10,All terms including phrases,cohere,23,24,0,0,1,1,23
+day1_consultation10,All terms including phrases,medasr,23,14,0,9,0,9,14
+day1_consultation11,Medical words,cohere,20,18,0,2,0,2,18
+day1_consultation11,Medical words,medasr,20,8,0,12,0,12,8
+day1_consultation11,Named medicines,cohere,6,4,0,2,0,2,4
+day1_consultation11,Named medicines,medasr,6,0,0,6,0,6,0
+day1_consultation11,Clinical words,cohere,14,14,0,0,0,0,14
+day1_consultation11,Clinical words,medasr,14,8,0,6,0,6,8
+day1_consultation11,Clinical phrases,cohere,0,0,0,0,0,0,0
+day1_consultation11,Clinical phrases,medasr,0,0,0,0,0,0,0
+day1_consultation11,All terms including phrases,cohere,20,18,0,2,0,2,18
+day1_consultation11,All terms including phrases,medasr,20,8,0,12,0,12,8
+day1_consultation12,Medical words,cohere,22,19,0,3,0,3,19
+day1_consultation12,Medical words,medasr,22,15,0,7,0,7,15
+day1_consultation12,Named medicines,cohere,3,1,0,2,0,2,1
+day1_consultation12,Named medicines,medasr,3,0,0,3,0,3,0
+day1_consultation12,Clinical words,cohere,19,18,0,1,0,1,18
+day1_consultation12,Clinical words,medasr,19,15,0,4,0,4,15
+day1_consultation12,Clinical phrases,cohere,1,1,0,0,0,0,1
+day1_consultation12,Clinical phrases,medasr,1,1,0,0,0,0,1
+day1_consultation12,All terms including phrases,cohere,23,20,0,3,0,3,20
+day1_consultation12,All terms including phrases,medasr,23,16,0,7,0,7,16
+day1_consultation13,Medical words,cohere,19,20,0,0,1,1,19
+day1_consultation13,Medical words,medasr,19,19,0,0,0,0,19
+day1_consultation13,Named medicines,cohere,8,9,0,0,1,1,8
+day1_consultation13,Named medicines,medasr,8,8,0,0,0,0,8
+day1_consultation13,Clinical words,cohere,11,11,0,0,0,0,11
+day1_consultation13,Clinical words,medasr,11,11,0,0,0,0,11
+day1_consultation13,Clinical phrases,cohere,1,1,0,0,0,0,1
+day1_consultation13,Clinical phrases,medasr,1,1,0,0,0,0,1
+day1_consultation13,All terms including phrases,cohere,20,21,0,0,1,1,20
+day1_consultation13,All terms including phrases,medasr,20,20,0,0,0,0,20
+day1_consultation14,Medical words,cohere,20,21,0,0,1,1,20
+day1_consultation14,Medical words,medasr,20,9,0,11,0,11,9
+day1_consultation14,Named medicines,cohere,3,4,0,0,1,1,3
+day1_consultation14,Named medicines,medasr,3,2,0,1,0,1,2
+day1_consultation14,Clinical words,cohere,17,17,0,0,0,0,17
+day1_consultation14,Clinical words,medasr,17,7,0,10,0,10,7
+day1_consultation14,Clinical phrases,cohere,7,7,0,0,0,0,7
+day1_consultation14,Clinical phrases,medasr,7,3,0,4,0,4,3
+day1_consultation14,All terms including phrases,cohere,25,26,0,0,1,1,25
+day1_consultation14,All terms including phrases,medasr,25,12,0,13,0,13,12
+day1_consultation15,Medical words,cohere,17,17,0,0,0,0,17
+day1_consultation15,Medical words,medasr,17,7,0,10,0,10,7
+day1_consultation15,Named medicines,cohere,1,1,0,0,0,0,1
+day1_consultation15,Named medicines,medasr,1,0,0,1,0,1,0
+day1_consultation15,Clinical words,cohere,16,16,0,0,0,0,16
+day1_consultation15,Clinical words,medasr,16,7,0,9,0,9,7
+day1_consultation15,Clinical phrases,cohere,1,1,0,0,0,0,1
+day1_consultation15,Clinical phrases,medasr,1,0,0,1,0,1,0
+day1_consultation15,All terms including phrases,cohere,17,17,0,0,0,0,17
+day1_consultation15,All terms including phrases,medasr,17,7,0,10,0,10,7
+day2_consultation01,Medical words,cohere,8,8,0,0,0,0,8
+day2_consultation01,Medical words,medasr,8,3,0,5,0,5,3
+day2_consultation01,Named medicines,cohere,0,0,0,0,0,0,0
+day2_consultation01,Named medicines,medasr,0,0,0,0,0,0,0
+day2_consultation01,Clinical words,cohere,8,8,0,0,0,0,8
+day2_consultation01,Clinical words,medasr,8,3,0,5,0,5,3
+day2_consultation01,Clinical phrases,cohere,1,1,0,0,0,0,1
+day2_consultation01,Clinical phrases,medasr,1,0,0,1,0,1,0
+day2_consultation01,All terms including phrases,cohere,9,9,0,0,0,0,9
+day2_consultation01,All terms including phrases,medasr,9,3,0,6,0,6,3
+day2_consultation02,Medical words,cohere,19,19,0,0,0,0,19
+day2_consultation02,Medical words,medasr,19,15,0,4,0,4,15
+day2_consultation02,Named medicines,cohere,1,1,0,0,0,0,1
+day2_consultation02,Named medicines,medasr,1,1,0,0,0,0,1
+day2_consultation02,Clinical words,cohere,18,18,0,0,0,0,18
+day2_consultation02,Clinical words,medasr,18,14,0,4,0,4,14
+day2_consultation02,Clinical phrases,cohere,8,7,0,1,0,1,7
+day2_consultation02,Clinical phrases,medasr,8,6,0,2,0,2,6
+day2_consultation02,All terms including phrases,cohere,25,24,0,1,0,1,24
+day2_consultation02,All terms including phrases,medasr,25,19,0,6,0,6,19
+day2_consultation03,Medical words,cohere,9,10,0,0,1,1,9
+day2_consultation03,Medical words,medasr,9,1,0,8,0,8,1
+day2_consultation03,Named medicines,cohere,2,2,0,0,0,0,2
+day2_consultation03,Named medicines,medasr,2,0,0,2,0,2,0
+day2_consultation03,Clinical words,cohere,7,8,0,0,1,1,7
+day2_consultation03,Clinical words,medasr,7,1,0,6,0,6,1
+day2_consultation03,Clinical phrases,cohere,1,1,0,0,0,0,1
+day2_consultation03,Clinical phrases,medasr,1,0,0,1,0,1,0
+day2_consultation03,All terms including phrases,cohere,9,10,0,0,1,1,9
+day2_consultation03,All terms including phrases,medasr,9,1,0,8,0,8,1
+day2_consultation04,Medical words,cohere,20,21,0,0,1,1,20
+day2_consultation04,Medical words,medasr,20,7,1,13,0,14,6
+day2_consultation04,Named medicines,cohere,5,5,0,0,0,0,5
+day2_consultation04,Named medicines,medasr,5,0,0,5,0,5,0
+day2_consultation04,Clinical words,cohere,15,16,0,0,1,1,15
+day2_consultation04,Clinical words,medasr,15,7,1,8,0,9,6
+day2_consultation04,Clinical phrases,cohere,9,9,0,0,0,0,9
+day2_consultation04,Clinical phrases,medasr,9,7,0,2,0,2,7
+day2_consultation04,All terms including phrases,cohere,29,30,0,0,1,1,29
+day2_consultation04,All terms including phrases,medasr,29,14,1,15,0,16,13
+day2_consultation05,Medical words,cohere,35,34,0,1,0,1,34
+day2_consultation05,Medical words,medasr,35,29,0,6,0,6,28
+day2_consultation05,Named medicines,cohere,4,4,0,0,0,0,4
+day2_consultation05,Named medicines,medasr,4,3,0,1,0,1,3
+day2_consultation05,Clinical words,cohere,31,30,0,1,0,1,30
+day2_consultation05,Clinical words,medasr,31,26,0,5,0,5,25
+day2_consultation05,Clinical phrases,cohere,7,7,0,0,0,0,7
+day2_consultation05,Clinical phrases,medasr,7,4,0,3,0,3,4
+day2_consultation05,All terms including phrases,cohere,42,41,0,1,0,1,41
+day2_consultation05,All terms including phrases,medasr,42,33,0,9,0,9,32
+day2_consultation06,Medical words,cohere,22,21,0,1,0,1,21
+day2_consultation06,Medical words,medasr,22,15,0,7,0,7,15
+day2_consultation06,Named medicines,cohere,4,3,0,1,0,1,3
+day2_consultation06,Named medicines,medasr,4,1,0,3,0,3,1
+day2_consultation06,Clinical words,cohere,18,18,0,0,0,0,18
+day2_consultation06,Clinical words,medasr,18,14,0,4,0,4,14
+day2_consultation06,Clinical phrases,cohere,3,3,0,0,0,0,3
+day2_consultation06,Clinical phrases,medasr,3,3,0,0,0,0,3
+day2_consultation06,All terms including phrases,cohere,22,21,0,1,0,1,21
+day2_consultation06,All terms including phrases,medasr,22,15,0,7,0,7,15
+day2_consultation07,Medical words,cohere,19,19,0,0,0,0,19
+day2_consultation07,Medical words,medasr,19,17,0,2,0,2,17
+day2_consultation07,Named medicines,cohere,3,3,0,0,0,0,3
+day2_consultation07,Named medicines,medasr,3,3,0,0,0,0,3
+day2_consultation07,Clinical words,cohere,16,16,0,0,0,0,16
+day2_consultation07,Clinical words,medasr,16,14,0,2,0,2,14
+day2_consultation07,Clinical phrases,cohere,9,9,0,0,0,0,9
+day2_consultation07,Clinical phrases,medasr,9,8,0,1,0,1,8
+day2_consultation07,All terms including phrases,cohere,26,26,0,0,0,0,26
+day2_consultation07,All terms including phrases,medasr,26,23,0,3,0,3,23
+day2_consultation08,Medical words,cohere,17,16,0,1,0,1,16
+day2_consultation08,Medical words,medasr,17,3,0,14,0,14,3
+day2_consultation08,Named medicines,cohere,3,2,0,1,0,1,2
+day2_consultation08,Named medicines,medasr,3,1,0,2,0,2,1
+day2_consultation08,Clinical words,cohere,14,14,0,0,0,0,14
+day2_consultation08,Clinical words,medasr,14,2,0,12,0,12,2
+day2_consultation08,Clinical phrases,cohere,6,6,0,0,0,0,6
+day2_consultation08,Clinical phrases,medasr,6,3,0,3,0,3,3
+day2_consultation08,All terms including phrases,cohere,23,22,0,1,0,1,22
+day2_consultation08,All terms including phrases,medasr,23,6,0,17,0,17,6
+day2_consultation09,Medical words,cohere,9,9,0,0,0,0,9
+day2_consultation09,Medical words,medasr,9,9,0,0,0,0,9
+day2_consultation09,Named medicines,cohere,4,4,0,0,0,0,4
+day2_consultation09,Named medicines,medasr,4,4,0,0,0,0,4
+day2_consultation09,Clinical words,cohere,5,5,0,0,0,0,5
+day2_consultation09,Clinical words,medasr,5,5,0,0,0,0,5
+day2_consultation09,Clinical phrases,cohere,2,2,0,0,0,0,2
+day2_consultation09,Clinical phrases,medasr,2,2,0,0,0,0,2
+day2_consultation09,All terms including phrases,cohere,10,10,0,0,0,0,10
+day2_consultation09,All terms including phrases,medasr,10,10,0,0,0,0,10
+day2_consultation10,Medical words,cohere,24,22,0,2,0,2,22
+day2_consultation10,Medical words,medasr,24,13,0,11,0,11,13
+day2_consultation10,Named medicines,cohere,14,12,0,2,0,2,12
+day2_consultation10,Named medicines,medasr,14,7,0,7,0,7,7
+day2_consultation10,Clinical words,cohere,10,10,0,0,0,0,10
+day2_consultation10,Clinical words,medasr,10,6,0,4,0,4,6
+day2_consultation10,Clinical phrases,cohere,4,4,0,0,0,0,4
+day2_consultation10,Clinical phrases,medasr,4,2,0,2,0,2,2
+day2_consultation10,All terms including phrases,cohere,28,26,0,2,0,2,26
+day2_consultation10,All terms including phrases,medasr,28,15,0,13,0,13,15
+day3_consultation01,Medical words,cohere,23,20,0,3,0,3,20
+day3_consultation01,Medical words,medasr,23,15,0,8,0,8,15
+day3_consultation01,Named medicines,cohere,5,2,0,3,0,3,2
+day3_consultation01,Named medicines,medasr,5,2,0,3,0,3,2
+day3_consultation01,Clinical words,cohere,18,18,0,0,0,0,18
+day3_consultation01,Clinical words,medasr,18,13,0,5,0,5,13
+day3_consultation01,Clinical phrases,cohere,1,1,0,0,0,0,1
+day3_consultation01,Clinical phrases,medasr,1,1,0,0,0,0,1
+day3_consultation01,All terms including phrases,cohere,23,20,0,3,0,3,20
+day3_consultation01,All terms including phrases,medasr,23,15,0,8,0,8,15
+day3_consultation02,Medical words,cohere,10,10,0,0,0,0,10
+day3_consultation02,Medical words,medasr,10,6,0,4,0,4,6
+day3_consultation02,Named medicines,cohere,3,3,0,0,0,0,3
+day3_consultation02,Named medicines,medasr,3,0,0,3,0,3,0
+day3_consultation02,Clinical words,cohere,7,7,0,0,0,0,7
+day3_consultation02,Clinical words,medasr,7,6,0,1,0,1,6
+day3_consultation02,Clinical phrases,cohere,3,3,0,0,0,0,3
+day3_consultation02,Clinical phrases,medasr,3,2,0,1,0,1,2
+day3_consultation02,All terms including phrases,cohere,13,13,0,0,0,0,13
+day3_consultation02,All terms including phrases,medasr,13,8,0,5,0,5,8
+day3_consultation03,Medical words,cohere,18,18,0,0,0,0,18
+day3_consultation03,Medical words,medasr,18,10,0,8,0,8,10
+day3_consultation03,Named medicines,cohere,3,3,0,0,0,0,3
+day3_consultation03,Named medicines,medasr,3,0,0,3,0,3,0
+day3_consultation03,Clinical words,cohere,15,15,0,0,0,0,15
+day3_consultation03,Clinical words,medasr,15,10,0,5,0,5,10
+day3_consultation03,Clinical phrases,cohere,12,13,0,0,1,1,12
+day3_consultation03,Clinical phrases,medasr,12,8,1,4,0,5,7
+day3_consultation03,All terms including phrases,cohere,30,31,0,0,1,1,30
+day3_consultation03,All terms including phrases,medasr,30,18,1,12,0,13,17
+day3_consultation04,Medical words,cohere,47,46,1,4,3,8,42
+day3_consultation04,Medical words,medasr,47,28,0,19,0,19,28
+day3_consultation04,Named medicines,cohere,11,8,2,3,0,5,6
+day3_consultation04,Named medicines,medasr,11,3,0,8,0,8,3
+day3_consultation04,Clinical words,cohere,36,38,0,0,2,2,36
+day3_consultation04,Clinical words,medasr,36,25,0,11,0,11,25
+day3_consultation04,Clinical phrases,cohere,7,6,0,1,0,1,6
+day3_consultation04,Clinical phrases,medasr,7,2,0,5,0,5,2
+day3_consultation04,All terms including phrases,cohere,54,52,1,5,3,9,48
+day3_consultation04,All terms including phrases,medasr,54,30,0,24,0,24,30
+day3_consultation05,Medical words,cohere,8,10,0,0,2,2,8
+day3_consultation05,Medical words,medasr,8,6,0,2,0,2,6
+day3_consultation05,Named medicines,cohere,1,1,0,0,0,0,1
+day3_consultation05,Named medicines,medasr,1,0,0,1,0,1,0
+day3_consultation05,Clinical words,cohere,7,9,0,0,2,2,7
+day3_consultation05,Clinical words,medasr,7,6,0,1,0,1,6
+day3_consultation05,Clinical phrases,cohere,1,1,0,0,0,0,1
+day3_consultation05,Clinical phrases,medasr,1,1,0,0,0,0,1
+day3_consultation05,All terms including phrases,cohere,9,11,0,0,2,2,9
+day3_consultation05,All terms including phrases,medasr,9,7,0,2,0,2,7
+day3_consultation06,Medical words,cohere,7,7,0,0,0,0,7
+day3_consultation06,Medical words,medasr,7,5,0,2,0,2,5
+day3_consultation06,Named medicines,cohere,1,1,0,0,0,0,1
+day3_consultation06,Named medicines,medasr,1,1,0,0,0,0,1
+day3_consultation06,Clinical words,cohere,6,6,0,0,0,0,6
+day3_consultation06,Clinical words,medasr,6,4,0,2,0,2,4
+day3_consultation06,Clinical phrases,cohere,0,0,0,0,0,0,0
+day3_consultation06,Clinical phrases,medasr,0,0,0,0,0,0,0
+day3_consultation06,All terms including phrases,cohere,7,7,0,0,0,0,7
+day3_consultation06,All terms including phrases,medasr,7,5,0,2,0,2,5
+day3_consultation07,Medical words,cohere,44,44,3,2,2,7,39
+day3_consultation07,Medical words,medasr,44,15,0,29,0,29,14
+day3_consultation07,Named medicines,cohere,8,4,0,4,0,4,4
+day3_consultation07,Named medicines,medasr,8,0,0,8,0,8,0
+day3_consultation07,Clinical words,cohere,36,40,1,0,4,5,35
+day3_consultation07,Clinical words,medasr,36,15,0,21,0,21,14
+day3_consultation07,Clinical phrases,cohere,1,1,0,0,0,0,1
+day3_consultation07,Clinical phrases,medasr,1,1,0,0,0,0,1
+day3_consultation07,All terms including phrases,cohere,44,44,3,2,2,7,39
+day3_consultation07,All terms including phrases,medasr,44,15,0,29,0,29,14
+day3_consultation08,Medical words,cohere,9,11,0,0,2,2,9
+day3_consultation08,Medical words,medasr,9,4,0,6,1,7,3
+day3_consultation08,Named medicines,cohere,4,6,0,0,2,2,4
+day3_consultation08,Named medicines,medasr,4,1,0,3,0,3,1
+day3_consultation08,Clinical words,cohere,5,5,0,0,0,0,5
+day3_consultation08,Clinical words,medasr,5,3,0,3,1,4,2
+day3_consultation08,Clinical phrases,cohere,6,6,0,0,0,0,6
+day3_consultation08,Clinical phrases,medasr,6,4,0,2,0,2,4
+day3_consultation08,All terms including phrases,cohere,15,17,0,0,2,2,15
+day3_consultation08,All terms including phrases,medasr,15,8,0,8,1,9,7
+day3_consultation09,Medical words,cohere,17,17,0,0,0,0,17
+day3_consultation09,Medical words,medasr,17,15,0,2,0,2,15
+day3_consultation09,Named medicines,cohere,4,4,0,0,0,0,4
+day3_consultation09,Named medicines,medasr,4,4,0,0,0,0,4
+day3_consultation09,Clinical words,cohere,13,13,0,0,0,0,13
+day3_consultation09,Clinical words,medasr,13,11,0,2,0,2,11
+day3_consultation09,Clinical phrases,cohere,2,2,0,0,0,0,2
+day3_consultation09,Clinical phrases,medasr,2,1,0,1,0,1,1
+day3_consultation09,All terms including phrases,cohere,17,17,0,0,0,0,17
+day3_consultation09,All terms including phrases,medasr,17,15,0,2,0,2,15
+day3_consultation10,Medical words,cohere,33,30,0,3,0,3,30
+day3_consultation10,Medical words,medasr,33,15,1,18,0,19,14
+day3_consultation10,Named medicines,cohere,4,1,0,3,0,3,1
+day3_consultation10,Named medicines,medasr,4,3,1,1,0,2,2
+day3_consultation10,Clinical words,cohere,29,29,0,0,0,0,29
+day3_consultation10,Clinical words,medasr,29,12,0,17,0,17,12
+day3_consultation10,Clinical phrases,cohere,0,0,0,0,0,0,0
+day3_consultation10,Clinical phrases,medasr,0,0,0,0,0,0,0
+day3_consultation10,All terms including phrases,cohere,33,30,0,3,0,3,30
+day3_consultation10,All terms including phrases,medasr,33,15,1,18,0,19,14
+day4_consultation01,Medical words,cohere,8,9,0,0,1,1,8
+day4_consultation01,Medical words,medasr,8,7,0,1,0,1,7
+day4_consultation01,Named medicines,cohere,0,1,0,0,1,1,0
+day4_consultation01,Named medicines,medasr,0,0,0,0,0,0,0
+day4_consultation01,Clinical words,cohere,8,8,0,0,0,0,8
+day4_consultation01,Clinical words,medasr,8,7,0,1,0,1,7
+day4_consultation01,Clinical phrases,cohere,7,7,0,0,0,0,7
+day4_consultation01,Clinical phrases,medasr,7,7,0,0,0,0,7
+day4_consultation01,All terms including phrases,cohere,15,16,0,0,1,1,15
+day4_consultation01,All terms including phrases,medasr,15,14,0,1,0,1,14
+day4_consultation02,Medical words,cohere,4,4,1,0,0,1,3
+day4_consultation02,Medical words,medasr,4,2,1,2,0,3,1
+day4_consultation02,Named medicines,cohere,2,2,0,0,0,0,2
+day4_consultation02,Named medicines,medasr,2,1,0,1,0,1,1
+day4_consultation02,Clinical words,cohere,2,2,1,0,0,1,1
+day4_consultation02,Clinical words,medasr,2,1,1,1,0,2,0
+day4_consultation02,Clinical phrases,cohere,1,1,0,0,0,0,1
+day4_consultation02,Clinical phrases,medasr,1,1,0,0,0,0,1
+day4_consultation02,All terms including phrases,cohere,5,5,1,0,0,1,4
+day4_consultation02,All terms including phrases,medasr,5,3,1,2,0,3,2
+day4_consultation03,Medical words,cohere,5,6,0,0,1,1,5
+day4_consultation03,Medical words,medasr,5,1,0,4,0,4,1
+day4_consultation03,Named medicines,cohere,4,4,0,0,0,0,4
+day4_consultation03,Named medicines,medasr,4,1,0,3,0,3,1
+day4_consultation03,Clinical words,cohere,1,2,0,0,1,1,1
+day4_consultation03,Clinical words,medasr,1,0,0,1,0,1,0
+day4_consultation03,Clinical phrases,cohere,6,6,0,0,0,0,6
+day4_consultation03,Clinical phrases,medasr,6,6,0,0,0,0,5
+day4_consultation03,All terms including phrases,cohere,11,12,0,0,1,1,11
+day4_consultation03,All terms including phrases,medasr,11,7,0,4,0,4,6
+day4_consultation04,Medical words,cohere,25,25,0,0,0,0,25
+day4_consultation04,Medical words,medasr,25,11,0,14,0,14,11
+day4_consultation04,Named medicines,cohere,0,0,0,0,0,0,0
+day4_consultation04,Named medicines,medasr,0,0,0,0,0,0,0
+day4_consultation04,Clinical words,cohere,25,25,0,0,0,0,25
+day4_consultation04,Clinical words,medasr,25,11,0,14,0,14,11
+day4_consultation04,Clinical phrases,cohere,1,1,0,0,0,0,1
+day4_consultation04,Clinical phrases,medasr,1,1,0,0,0,0,1
+day4_consultation04,All terms including phrases,cohere,26,26,0,0,0,0,26
+day4_consultation04,All terms including phrases,medasr,26,12,0,14,0,14,12
+day4_consultation05,Medical words,cohere,21,21,0,1,1,2,20
+day4_consultation05,Medical words,medasr,21,17,0,4,0,4,17
+day4_consultation05,Named medicines,cohere,0,1,0,0,1,1,0
+day4_consultation05,Named medicines,medasr,0,0,0,0,0,0,0
+day4_consultation05,Clinical words,cohere,21,20,0,1,0,1,20
+day4_consultation05,Clinical words,medasr,21,17,0,4,0,4,17
+day4_consultation05,Clinical phrases,cohere,2,2,0,0,0,0,2
+day4_consultation05,Clinical phrases,medasr,2,2,0,0,0,0,2
+day4_consultation05,All terms including phrases,cohere,23,23,0,1,1,2,22
+day4_consultation05,All terms including phrases,medasr,23,19,0,4,0,4,19
+day4_consultation06,Medical words,cohere,33,33,1,0,0,1,32
+day4_consultation06,Medical words,medasr,33,27,2,6,0,8,25
+day4_consultation06,Named medicines,cohere,5,5,0,0,0,0,5
+day4_consultation06,Named medicines,medasr,5,2,0,3,0,3,2
+day4_consultation06,Clinical words,cohere,28,28,1,0,0,1,27
+day4_consultation06,Clinical words,medasr,28,25,2,3,0,5,23
+day4_consultation06,Clinical phrases,cohere,0,0,0,0,0,0,0
+day4_consultation06,Clinical phrases,medasr,0,0,0,0,0,0,0
+day4_consultation06,All terms including phrases,cohere,33,33,1,0,0,1,32
+day4_consultation06,All terms including phrases,medasr,33,27,2,6,0,8,25
+day4_consultation07,Medical words,cohere,15,16,0,0,1,1,15
+day4_consultation07,Medical words,medasr,15,13,0,3,1,4,12
+day4_consultation07,Named medicines,cohere,1,1,0,0,0,0,1
+day4_consultation07,Named medicines,medasr,1,0,0,1,0,1,0
+day4_consultation07,Clinical words,cohere,14,15,0,0,1,1,14
+day4_consultation07,Clinical words,medasr,14,13,0,2,1,3,12
+day4_consultation07,Clinical phrases,cohere,8,9,0,0,1,1,8
+day4_consultation07,Clinical phrases,medasr,8,9,2,0,1,3,6
+day4_consultation07,All terms including phrases,cohere,23,25,0,0,2,2,23
+day4_consultation07,All terms including phrases,medasr,23,22,0,4,3,7,18
+day4_consultation08,Medical words,cohere,14,16,2,0,2,4,12
+day4_consultation08,Medical words,medasr,14,8,1,6,0,7,7
+day4_consultation08,Named medicines,cohere,1,3,0,0,2,2,1
+day4_consultation08,Named medicines,medasr,1,0,0,1,0,1,0
+day4_consultation08,Clinical words,cohere,13,13,2,0,0,2,11
+day4_consultation08,Clinical words,medasr,13,8,1,5,0,6,7
+day4_consultation08,Clinical phrases,cohere,3,3,0,0,0,0,3
+day4_consultation08,Clinical phrases,medasr,3,3,0,0,0,0,3
+day4_consultation08,All terms including phrases,cohere,17,19,2,0,2,4,15
+day4_consultation08,All terms including phrases,medasr,17,11,1,6,0,7,10
+day4_consultation09,Medical words,cohere,57,45,0,12,0,12,45
+day4_consultation09,Medical words,medasr,57,23,0,34,0,34,22
+day4_consultation09,Named medicines,cohere,20,8,0,12,0,12,8
+day4_consultation09,Named medicines,medasr,20,5,0,15,0,15,5
+day4_consultation09,Clinical words,cohere,37,37,0,0,0,0,37
+day4_consultation09,Clinical words,medasr,37,18,0,19,0,19,17
+day4_consultation09,Clinical phrases,cohere,6,6,0,0,0,0,6
+day4_consultation09,Clinical phrases,medasr,6,4,0,2,0,2,4
+day4_consultation09,All terms including phrases,cohere,63,51,0,12,0,12,51
+day4_consultation09,All terms including phrases,medasr,63,27,0,36,0,36,26
+day4_consultation10,Medical words,cohere,19,19,0,0,0,0,19
+day4_consultation10,Medical words,medasr,19,9,0,10,0,10,9
+day4_consultation10,Named medicines,cohere,5,5,0,0,0,0,5
+day4_consultation10,Named medicines,medasr,5,0,0,5,0,5,0
+day4_consultation10,Clinical words,cohere,14,14,0,0,0,0,14
+day4_consultation10,Clinical words,medasr,14,9,0,5,0,5,9
+day4_consultation10,Clinical phrases,cohere,0,0,0,0,0,0,0
+day4_consultation10,Clinical phrases,medasr,0,0,0,0,0,0,0
+day4_consultation10,All terms including phrases,cohere,19,19,0,0,0,0,19
+day4_consultation10,All terms including phrases,medasr,19,9,0,10,0,10,9
+day5_consultation01,Medical words,cohere,18,17,0,1,0,1,17
+day5_consultation01,Medical words,medasr,18,7,0,11,0,11,7
+day5_consultation01,Named medicines,cohere,9,8,0,1,0,1,8
+day5_consultation01,Named medicines,medasr,9,3,0,6,0,6,3
+day5_consultation01,Clinical words,cohere,9,9,0,0,0,0,9
+day5_consultation01,Clinical words,medasr,9,4,0,5,0,5,4
+day5_consultation01,Clinical phrases,cohere,7,7,0,0,0,0,7
+day5_consultation01,Clinical phrases,medasr,7,4,0,3,0,3,4
+day5_consultation01,All terms including phrases,cohere,25,24,0,1,0,1,24
+day5_consultation01,All terms including phrases,medasr,25,11,0,14,0,14,11
+day5_consultation02,Medical words,cohere,15,12,0,3,0,3,12
+day5_consultation02,Medical words,medasr,15,9,0,6,0,6,9
+day5_consultation02,Named medicines,cohere,5,2,0,3,0,3,2
+day5_consultation02,Named medicines,medasr,5,1,0,4,0,4,1
+day5_consultation02,Clinical words,cohere,10,10,0,0,0,0,10
+day5_consultation02,Clinical words,medasr,10,8,0,2,0,2,8
+day5_consultation02,Clinical phrases,cohere,0,0,0,0,0,0,0
+day5_consultation02,Clinical phrases,medasr,0,0,0,0,0,0,0
+day5_consultation02,All terms including phrases,cohere,15,12,0,3,0,3,12
+day5_consultation02,All terms including phrases,medasr,15,9,0,6,0,6,9
+day5_consultation03,Medical words,cohere,4,4,0,0,0,0,4
+day5_consultation03,Medical words,medasr,4,3,0,1,0,1,3
+day5_consultation03,Named medicines,cohere,0,0,0,0,0,0,0
+day5_consultation03,Named medicines,medasr,0,0,0,0,0,0,0
+day5_consultation03,Clinical words,cohere,4,4,0,0,0,0,4
+day5_consultation03,Clinical words,medasr,4,3,0,1,0,1,3
+day5_consultation03,Clinical phrases,cohere,4,4,0,0,0,0,4
+day5_consultation03,Clinical phrases,medasr,4,1,0,3,0,3,1
+day5_consultation03,All terms including phrases,cohere,8,8,0,0,0,0,8
+day5_consultation03,All terms including phrases,medasr,8,4,0,4,0,4,4
+day5_consultation04,Medical words,cohere,15,13,0,2,0,2,13
+day5_consultation04,Medical words,medasr,15,8,0,7,0,7,8
+day5_consultation04,Named medicines,cohere,4,2,0,2,0,2,2
+day5_consultation04,Named medicines,medasr,4,1,0,3,0,3,1
+day5_consultation04,Clinical words,cohere,11,11,0,0,0,0,11
+day5_consultation04,Clinical words,medasr,11,7,0,4,0,4,7
+day5_consultation04,Clinical phrases,cohere,0,0,0,0,0,0,0
+day5_consultation04,Clinical phrases,medasr,0,0,0,0,0,0,0
+day5_consultation04,All terms including phrases,cohere,15,13,0,2,0,2,13
+day5_consultation04,All terms including phrases,medasr,15,8,0,7,0,7,8
+day5_consultation05,Medical words,cohere,11,11,0,0,0,0,11
+day5_consultation05,Medical words,medasr,11,9,0,2,0,2,9
+day5_consultation05,Named medicines,cohere,1,1,0,0,0,0,1
+day5_consultation05,Named medicines,medasr,1,1,0,0,0,0,1
+day5_consultation05,Clinical words,cohere,10,10,0,0,0,0,10
+day5_consultation05,Clinical words,medasr,10,8,0,2,0,2,8
+day5_consultation05,Clinical phrases,cohere,0,0,0,0,0,0,0
+day5_consultation05,Clinical phrases,medasr,0,0,0,0,0,0,0
+day5_consultation05,All terms including phrases,cohere,11,11,0,0,0,0,11
+day5_consultation05,All terms including phrases,medasr,11,9,0,2,0,2,9
+day5_consultation06,Medical words,cohere,17,17,0,0,0,0,17
+day5_consultation06,Medical words,medasr,17,11,0,6,0,6,11
+day5_consultation06,Named medicines,cohere,1,1,0,0,0,0,1
+day5_consultation06,Named medicines,medasr,1,0,0,1,0,1,0
+day5_consultation06,Clinical words,cohere,16,16,0,0,0,0,16
+day5_consultation06,Clinical words,medasr,16,11,0,5,0,5,11
+day5_consultation06,Clinical phrases,cohere,1,1,0,0,0,0,1
+day5_consultation06,Clinical phrases,medasr,1,1,0,0,0,0,1
+day5_consultation06,All terms including phrases,cohere,17,17,0,0,0,0,17
+day5_consultation06,All terms including phrases,medasr,17,11,0,6,0,6,11
+day5_consultation07,Medical words,cohere,25,24,0,1,0,1,24
+day5_consultation07,Medical words,medasr,25,11,0,14,0,14,11
+day5_consultation07,Named medicines,cohere,6,5,0,1,0,1,5
+day5_consultation07,Named medicines,medasr,6,1,0,5,0,5,1
+day5_consultation07,Clinical words,cohere,19,19,0,0,0,0,19
+day5_consultation07,Clinical words,medasr,19,10,0,9,0,9,10
+day5_consultation07,Clinical phrases,cohere,6,6,0,0,0,0,6
+day5_consultation07,Clinical phrases,medasr,6,3,0,3,0,3,3
+day5_consultation07,All terms including phrases,cohere,31,30,0,1,0,1,30
+day5_consultation07,All terms including phrases,medasr,31,14,0,17,0,17,14
+day5_consultation08,Medical words,cohere,29,27,0,3,1,4,26
+day5_consultation08,Medical words,medasr,29,20,1,9,0,10,19
+day5_consultation08,Named medicines,cohere,2,0,0,2,0,2,0
+day5_consultation08,Named medicines,medasr,2,1,1,1,0,2,0
+day5_consultation08,Clinical words,cohere,27,27,0,1,1,2,26
+day5_consultation08,Clinical words,medasr,27,19,0,8,0,8,19
+day5_consultation08,Clinical phrases,cohere,7,7,0,0,0,0,7
+day5_consultation08,Clinical phrases,medasr,7,6,0,1,0,1,6
+day5_consultation08,All terms including phrases,cohere,36,34,0,3,1,4,33
+day5_consultation08,All terms including phrases,medasr,36,26,1,10,0,11,25
+day5_consultation09,Medical words,cohere,13,13,0,1,1,2,12
+day5_consultation09,Medical words,medasr,13,7,0,6,0,6,7
+day5_consultation09,Named medicines,cohere,0,0,0,0,0,0,0
+day5_consultation09,Named medicines,medasr,0,0,0,0,0,0,0
+day5_consultation09,Clinical words,cohere,13,13,0,1,1,2,12
+day5_consultation09,Clinical words,medasr,13,7,0,6,0,6,7
+day5_consultation09,Clinical phrases,cohere,4,6,0,0,2,2,4
+day5_consultation09,Clinical phrases,medasr,4,3,0,1,0,1,3
+day5_consultation09,All terms including phrases,cohere,17,19,1,0,2,3,16
+day5_consultation09,All terms including phrases,medasr,17,10,0,7,0,7,10
+day5_consultation10,Medical words,cohere,18,20,0,0,2,2,18
+day5_consultation10,Medical words,medasr,18,13,0,5,0,5,13
+day5_consultation10,Named medicines,cohere,7,7,0,0,0,0,7
+day5_consultation10,Named medicines,medasr,7,4,0,3,0,3,4
+day5_consultation10,Clinical words,cohere,11,13,0,0,2,2,11
+day5_consultation10,Clinical words,medasr,11,9,0,2,0,2,9
+day5_consultation10,Clinical phrases,cohere,3,3,0,0,0,0,3
+day5_consultation10,Clinical phrases,medasr,3,2,0,1,0,1,2
+day5_consultation10,All terms including phrases,cohere,21,23,0,0,2,2,21
+day5_consultation10,All terms including phrases,medasr,21,15,0,6,0,6,15
+day5_consultation11,Medical words,cohere,21,21,1,0,0,1,20
+day5_consultation11,Medical words,medasr,21,19,0,3,1,4,18
+day5_consultation11,Named medicines,cohere,14,14,0,0,0,0,14
+day5_consultation11,Named medicines,medasr,14,13,0,1,0,1,13
+day5_consultation11,Clinical words,cohere,7,7,1,0,0,1,6
+day5_consultation11,Clinical words,medasr,7,6,0,2,1,3,5
+day5_consultation11,Clinical phrases,cohere,1,1,0,0,0,0,1
+day5_consultation11,Clinical phrases,medasr,1,1,0,0,0,0,1
+day5_consultation11,All terms including phrases,cohere,22,22,1,0,0,1,21
+day5_consultation11,All terms including phrases,medasr,22,20,0,3,1,4,19
+day5_consultation12,Medical words,cohere,11,11,0,0,0,0,11
+day5_consultation12,Medical words,medasr,11,5,0,6,0,6,5
+day5_consultation12,Named medicines,cohere,6,6,0,0,0,0,6
+day5_consultation12,Named medicines,medasr,6,2,0,4,0,4,2
+day5_consultation12,Clinical words,cohere,5,5,0,0,0,0,5
+day5_consultation12,Clinical words,medasr,5,3,0,2,0,2,3
+day5_consultation12,Clinical phrases,cohere,1,1,0,0,0,0,1
+day5_consultation12,Clinical phrases,medasr,1,1,0,0,0,0,1
+day5_consultation12,All terms including phrases,cohere,12,12,0,0,0,0,12
+day5_consultation12,All terms including phrases,medasr,12,6,0,6,0,6,6

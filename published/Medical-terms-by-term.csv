@@ -1,0 +1,1145 @@
+scope,term,model,reference_mentions,context_matches
+All terms including phrases,abdominal,cohere,11,11
+All terms including phrases,abdominal,medasr,11,10
+All terms including phrases,acetaminophen,cohere,1,1
+All terms including phrases,acetaminophen,medasr,1,1
+All terms including phrases,aerosinusitis,cohere,1,1
+All terms including phrases,aerosinusitis,medasr,1,0
+All terms including phrases,airway,cohere,1,1
+All terms including phrases,airway,medasr,1,1
+All terms including phrases,aleve,cohere,2,2
+All terms including phrases,aleve,medasr,2,1
+All terms including phrases,allergic,cohere,21,21
+All terms including phrases,allergic,medasr,21,11
+All terms including phrases,allergic reaction,cohere,7,7
+All terms including phrases,allergic reaction,medasr,7,7
+All terms including phrases,allergy,cohere,77,77
+All terms including phrases,allergy,medasr,77,39
+All terms including phrases,amlodipine,cohere,1,1
+All terms including phrases,amlodipine,medasr,1,1
+All terms including phrases,amoxicillin,cohere,7,7
+All terms including phrases,amoxicillin,medasr,7,2
+All terms including phrases,anaemia,cohere,2,2
+All terms including phrases,anaemia,medasr,2,2
+All terms including phrases,analgesia,cohere,1,1
+All terms including phrases,analgesia,medasr,1,1
+All terms including phrases,anaphylactic,cohere,5,5
+All terms including phrases,anaphylactic,medasr,5,5
+All terms including phrases,anaphylaxis,cohere,1,1
+All terms including phrases,anaphylaxis,medasr,1,1
+All terms including phrases,angina,cohere,2,2
+All terms including phrases,angina,medasr,2,2
+All terms including phrases,anti-inflammatory,cohere,7,7
+All terms including phrases,anti-inflammatory,medasr,7,5
+All terms including phrases,antibiotic,cohere,30,30
+All terms including phrases,antibiotic,medasr,30,24
+All terms including phrases,antibody,cohere,1,1
+All terms including phrases,antibody,medasr,1,1
+All terms including phrases,antihistamine,cohere,28,26
+All terms including phrases,antihistamine,medasr,28,12
+All terms including phrases,artery,cohere,1,1
+All terms including phrases,artery,medasr,1,1
+All terms including phrases,arthritis,cohere,1,1
+All terms including phrases,arthritis,medasr,1,1
+All terms including phrases,aspirin,cohere,11,10
+All terms including phrases,aspirin,medasr,11,7
+All terms including phrases,asthma,cohere,58,58
+All terms including phrases,asthma,medasr,58,33
+All terms including phrases,asthmatic,cohere,2,2
+All terms including phrases,asthmatic,medasr,2,1
+All terms including phrases,asymmetry,cohere,1,1
+All terms including phrases,asymmetry,medasr,1,1
+All terms including phrases,autoimmune,cohere,1,1
+All terms including phrases,autoimmune,medasr,1,1
+All terms including phrases,bacterial,cohere,4,4
+All terms including phrases,bacterial,medasr,4,4
+All terms including phrases,bactroban,cohere,1,0
+All terms including phrases,bactroban,medasr,1,0
+All terms including phrases,bell's palsy,cohere,1,1
+All terms including phrases,bell's palsy,medasr,1,0
+All terms including phrases,betnovate,cohere,1,0
+All terms including phrases,betnovate,medasr,1,0
+All terms including phrases,bicarbonate,cohere,1,1
+All terms including phrases,bicarbonate,medasr,1,1
+All terms including phrases,bisoprolol,cohere,2,0
+All terms including phrases,bisoprolol,medasr,2,0
+All terms including phrases,bladder,cohere,4,4
+All terms including phrases,bladder,medasr,4,3
+All terms including phrases,blanching,cohere,1,1
+All terms including phrases,blanching,medasr,1,1
+All terms including phrases,blood clot,cohere,1,1
+All terms including phrases,blood clot,medasr,1,0
+All terms including phrases,blood pressure,cohere,21,21
+All terms including phrases,blood pressure,medasr,21,14
+All terms including phrases,blood test,cohere,27,26
+All terms including phrases,blood test,medasr,27,18
+All terms including phrases,bursitis,cohere,1,1
+All terms including phrases,bursitis,medasr,1,1
+All terms including phrases,cancer,cohere,24,23
+All terms including phrases,cancer,medasr,24,11
+All terms including phrases,carotid,cohere,1,1
+All terms including phrases,carotid,medasr,1,1
+All terms including phrases,cartilage,cohere,1,1
+All terms including phrases,cartilage,medasr,1,0
+All terms including phrases,cetirizine,cohere,2,0
+All terms including phrases,cetirizine,medasr,2,1
+All terms including phrases,cetraben,cohere,1,0
+All terms including phrases,cetraben,medasr,1,0
+All terms including phrases,chest infection,cohere,8,8
+All terms including phrases,chest infection,medasr,8,8
+All terms including phrases,chest pain,cohere,23,23
+All terms including phrases,chest pain,medasr,23,16
+All terms including phrases,chlorphenamine,cohere,1,1
+All terms including phrases,chlorphenamine,medasr,1,0
+All terms including phrases,cholesterol,cohere,8,8
+All terms including phrases,cholesterol,medasr,8,8
+All terms including phrases,clenil,cohere,13,0
+All terms including phrases,clenil,medasr,13,0
+All terms including phrases,clindamycin,cohere,5,5
+All terms including phrases,clindamycin,medasr,5,3
+All terms including phrases,co-codamol,cohere,1,1
+All terms including phrases,co-codamol,medasr,1,0
+All terms including phrases,codeine,cohere,3,3
+All terms including phrases,codeine,medasr,3,2
+All terms including phrases,colon,cohere,2,2
+All terms including phrases,colon,medasr,2,1
+All terms including phrases,congestion,cohere,1,1
+All terms including phrases,congestion,medasr,1,1
+All terms including phrases,constipation,cohere,6,6
+All terms including phrases,constipation,medasr,6,4
+All terms including phrases,contraception,cohere,12,12
+All terms including phrases,contraception,medasr,12,2
+All terms including phrases,contraceptive,cohere,2,2
+All terms including phrases,contraceptive,medasr,2,1
+All terms including phrases,cystitis,cohere,1,1
+All terms including phrases,cystitis,medasr,1,1
+All terms including phrases,dehydration,cohere,2,2
+All terms including phrases,dehydration,medasr,2,2
+All terms including phrases,dengue,cohere,1,1
+All terms including phrases,dengue,medasr,1,0
+All terms including phrases,depression,cohere,4,4
+All terms including phrases,depression,medasr,4,3
+All terms including phrases,dermal,cohere,3,3
+All terms including phrases,dermal,medasr,3,0
+All terms including phrases,dermatitis,cohere,5,5
+All terms including phrases,dermatitis,medasr,5,3
+All terms including phrases,diabetes,cohere,24,24
+All terms including phrases,diabetes,medasr,24,12
+All terms including phrases,diabetic,cohere,4,4
+All terms including phrases,diabetic,medasr,4,0
+All terms including phrases,diarrhoea,cohere,55,55
+All terms including phrases,diarrhoea,medasr,55,32
+All terms including phrases,dioralyte,cohere,6,0
+All terms including phrases,dioralyte,medasr,6,0
+All terms including phrases,diprobase,cohere,1,0
+All terms including phrases,diprobase,medasr,1,0
+All terms including phrases,diprovate,cohere,1,1
+All terms including phrases,diprovate,medasr,1,0
+All terms including phrases,diuretic,cohere,1,1
+All terms including phrases,diuretic,medasr,1,0
+All terms including phrases,eardrum,cohere,2,2
+All terms including phrases,eardrum,medasr,2,1
+All terms including phrases,ecg,cohere,2,2
+All terms including phrases,ecg,medasr,2,2
+All terms including phrases,echocardiogram,cohere,1,1
+All terms including phrases,echocardiogram,medasr,1,0
+All terms including phrases,eczema,cohere,28,27
+All terms including phrases,eczema,medasr,28,14
+All terms including phrases,emollient,cohere,5,5
+All terms including phrases,emollient,medasr,5,0
+All terms including phrases,epipen,cohere,1,1
+All terms including phrases,epipen,medasr,1,0
+All terms including phrases,exacerbation,cohere,4,4
+All terms including phrases,exacerbation,medasr,4,2
+All terms including phrases,fatigue,cohere,3,3
+All terms including phrases,fatigue,medasr,3,3
+All terms including phrases,fexofenadine,cohere,2,0
+All terms including phrases,fexofenadine,medasr,2,1
+All terms including phrases,furosemide,cohere,3,0
+All terms including phrases,furosemide,medasr,3,2
+All terms including phrases,gait,cohere,1,1
+All terms including phrases,gait,medasr,1,1
+All terms including phrases,gastroenteritis,cohere,5,5
+All terms including phrases,gastroenteritis,medasr,5,4
+All terms including phrases,gout,cohere,1,1
+All terms including phrases,gout,medasr,1,1
+All terms including phrases,hayfever,cohere,15,15
+All terms including phrases,hayfever,medasr,15,5
+All terms including phrases,heart attack,cohere,12,12
+All terms including phrases,heart attack,medasr,12,8
+All terms including phrases,heart failure,cohere,6,6
+All terms including phrases,heart failure,medasr,6,3
+All terms including phrases,heart rate,cohere,2,2
+All terms including phrases,heart rate,medasr,2,1
+All terms including phrases,heartburn,cohere,2,2
+All terms including phrases,heartburn,medasr,2,1
+All terms including phrases,hepatitis,cohere,1,1
+All terms including phrases,hepatitis,medasr,1,0
+All terms including phrases,high blood pressure,cohere,12,12
+All terms including phrases,high blood pressure,medasr,12,9
+All terms including phrases,hrt,cohere,1,1
+All terms including phrases,hrt,medasr,1,1
+All terms including phrases,hydrocortisone,cohere,6,6
+All terms including phrases,hydrocortisone,medasr,6,3
+All terms including phrases,hypertension,cohere,9,9
+All terms including phrases,hypertension,medasr,9,6
+All terms including phrases,hyperthyroid,cohere,3,1
+All terms including phrases,hyperthyroid,medasr,3,1
+All terms including phrases,hyperthyroidism,cohere,2,0
+All terms including phrases,hyperthyroidism,medasr,2,0
+All terms including phrases,hypothyroid,cohere,1,1
+All terms including phrases,hypothyroid,medasr,1,1
+All terms including phrases,hypothyroidism,cohere,9,8
+All terms including phrases,hypothyroidism,medasr,9,5
+All terms including phrases,ibs,cohere,5,5
+All terms including phrases,ibs,medasr,5,1
+All terms including phrases,ibuprofen,cohere,42,41
+All terms including phrases,ibuprofen,medasr,42,33
+All terms including phrases,implanon,cohere,9,6
+All terms including phrases,implanon,medasr,9,4
+All terms including phrases,indigestion,cohere,1,1
+All terms including phrases,indigestion,medasr,1,1
+All terms including phrases,inflammation,cohere,4,4
+All terms including phrases,inflammation,medasr,4,4
+All terms including phrases,inhaler,cohere,47,44
+All terms including phrases,inhaler,medasr,47,30
+All terms including phrases,inspiratory,cohere,1,1
+All terms including phrases,inspiratory,medasr,1,1
+All terms including phrases,intubation,cohere,1,1
+All terms including phrases,intubation,medasr,1,0
+All terms including phrases,ischaemic,cohere,1,1
+All terms including phrases,ischaemic,medasr,1,1
+All terms including phrases,labyrinthitis,cohere,2,2
+All terms including phrases,labyrinthitis,medasr,2,1
+All terms including phrases,lasik,cohere,1,1
+All terms including phrases,lasik,medasr,1,1
+All terms including phrases,lemsip,cohere,1,1
+All terms including phrases,lemsip,medasr,1,0
+All terms including phrases,lexapro,cohere,2,0
+All terms including phrases,lexapro,medasr,2,2
+All terms including phrases,ligament,cohere,1,1
+All terms including phrases,ligament,medasr,1,1
+All terms including phrases,lisinopril,cohere,6,3
+All terms including phrases,lisinopril,medasr,6,3
+All terms including phrases,loratadine,cohere,3,2
+All terms including phrases,loratadine,medasr,3,3
+All terms including phrases,losartan,cohere,1,1
+All terms including phrases,losartan,medasr,1,1
+All terms including phrases,lupus,cohere,1,1
+All terms including phrases,lupus,medasr,1,1
+All terms including phrases,lyme,cohere,2,1
+All terms including phrases,lyme,medasr,2,0
+All terms including phrases,malaria,cohere,3,3
+All terms including phrases,malaria,medasr,3,1
+All terms including phrases,mebeverine,cohere,3,0
+All terms including phrases,mebeverine,medasr,3,0
+All terms including phrases,melatonin,cohere,4,4
+All terms including phrases,melatonin,medasr,4,4
+All terms including phrases,meningitis,cohere,4,4
+All terms including phrases,meningitis,medasr,4,4
+All terms including phrases,menstrual,cohere,6,6
+All terms including phrases,menstrual,medasr,6,3
+All terms including phrases,metformin,cohere,6,6
+All terms including phrases,metformin,medasr,6,2
+All terms including phrases,methotrexate,cohere,5,5
+All terms including phrases,methotrexate,medasr,5,0
+All terms including phrases,metoprolol,cohere,1,1
+All terms including phrases,metoprolol,medasr,1,1
+All terms including phrases,microgynon,cohere,3,3
+All terms including phrases,microgynon,medasr,3,0
+All terms including phrases,migraine,cohere,49,49
+All terms including phrases,migraine,medasr,49,34
+All terms including phrases,morphine,cohere,1,1
+All terms including phrases,morphine,medasr,1,1
+All terms including phrases,mucus,cohere,4,4
+All terms including phrases,mucus,medasr,4,0
+All terms including phrases,multiple sclerosis,cohere,2,2
+All terms including phrases,multiple sclerosis,medasr,2,1
+All terms including phrases,naproxen,cohere,3,3
+All terms including phrases,naproxen,medasr,3,3
+All terms including phrases,nausea,cohere,35,35
+All terms including phrases,nausea,medasr,35,32
+All terms including phrases,neurofibromatosis,cohere,1,1
+All terms including phrases,neurofibromatosis,medasr,1,0
+All terms including phrases,neurological,cohere,5,5
+All terms including phrases,neurological,medasr,5,4
+All terms including phrases,neurology,cohere,1,1
+All terms including phrases,neurology,medasr,1,1
+All terms including phrases,nitrofurantoin,cohere,2,2
+All terms including phrases,nitrofurantoin,medasr,2,2
+All terms including phrases,nkda,cohere,1,1
+All terms including phrases,nkda,medasr,1,1
+All terms including phrases,nurofen,cohere,2,2
+All terms including phrases,nurofen,medasr,2,0
+All terms including phrases,oral rehydration salts,cohere,1,1
+All terms including phrases,oral rehydration salts,medasr,1,1
+All terms including phrases,osteoarthritis,cohere,3,3
+All terms including phrases,osteoarthritis,medasr,3,2
+All terms including phrases,osteoporosis,cohere,1,1
+All terms including phrases,osteoporosis,medasr,1,0
+All terms including phrases,ovarian,cohere,1,1
+All terms including phrases,ovarian,medasr,1,1
+All terms including phrases,palpitation,cohere,9,9
+All terms including phrases,palpitation,medasr,9,6
+All terms including phrases,paracetamol,cohere,36,36
+All terms including phrases,paracetamol,medasr,36,1
+All terms including phrases,peak flow,cohere,10,9
+All terms including phrases,peak flow,medasr,10,4
+All terms including phrases,penicillin,cohere,4,4
+All terms including phrases,penicillin,medasr,4,4
+All terms including phrases,phlegm,cohere,7,7
+All terms including phrases,phlegm,medasr,7,3
+All terms including phrases,pins and needles,cohere,6,6
+All terms including phrases,pins and needles,medasr,6,2
+All terms including phrases,piriton,cohere,4,0
+All terms including phrases,piriton,medasr,4,0
+All terms including phrases,pneumonia,cohere,1,1
+All terms including phrases,pneumonia,medasr,1,1
+All terms including phrases,polyp,cohere,2,2
+All terms including phrases,polyp,medasr,2,0
+All terms including phrases,probiotic,cohere,1,1
+All terms including phrases,probiotic,medasr,1,1
+All terms including phrases,prophylactic,cohere,2,2
+All terms including phrases,prophylactic,medasr,2,2
+All terms including phrases,psychiatric,cohere,1,1
+All terms including phrases,psychiatric,medasr,1,1
+All terms including phrases,reflux,cohere,2,1
+All terms including phrases,reflux,medasr,2,1
+All terms including phrases,rehydration,cohere,2,2
+All terms including phrases,rehydration,medasr,2,2
+All terms including phrases,rennie,cohere,2,2
+All terms including phrases,rennie,medasr,2,0
+All terms including phrases,respiratory,cohere,1,1
+All terms including phrases,respiratory,medasr,1,1
+All terms including phrases,rheumatoid arthritis,cohere,1,1
+All terms including phrases,rheumatoid arthritis,medasr,1,1
+All terms including phrases,rheumatological,cohere,1,1
+All terms including phrases,rheumatological,medasr,1,1
+All terms including phrases,rheumatology,cohere,1,1
+All terms including phrases,rheumatology,medasr,1,1
+All terms including phrases,salbutamol,cohere,10,8
+All terms including phrases,salbutamol,medasr,10,0
+All terms including phrases,seizure,cohere,2,2
+All terms including phrases,seizure,medasr,2,2
+All terms including phrases,septic,cohere,1,1
+All terms including phrases,septic,medasr,1,1
+All terms including phrases,seroxat,cohere,1,0
+All terms including phrases,seroxat,medasr,1,0
+All terms including phrases,sertraline,cohere,3,1
+All terms including phrases,sertraline,medasr,3,1
+All terms including phrases,shortness of breath,cohere,27,27
+All terms including phrases,shortness of breath,medasr,27,23
+All terms including phrases,side effect,cohere,4,4
+All terms including phrases,side effect,medasr,4,4
+All terms including phrases,sinus,cohere,3,3
+All terms including phrases,sinus,medasr,3,2
+All terms including phrases,sle,cohere,2,2
+All terms including phrases,sle,medasr,2,0
+All terms including phrases,sputum,cohere,1,1
+All terms including phrases,sputum,medasr,1,0
+All terms including phrases,steroid,cohere,26,26
+All terms including phrases,steroid,medasr,26,18
+All terms including phrases,steroidal,cohere,1,1
+All terms including phrases,steroidal,medasr,1,0
+All terms including phrases,stethoscope,cohere,1,1
+All terms including phrases,stethoscope,medasr,1,0
+All terms including phrases,stridor,cohere,1,1
+All terms including phrases,stridor,medasr,1,1
+All terms including phrases,stroke,cohere,17,17
+All terms including phrases,stroke,medasr,17,13
+All terms including phrases,tension headache,cohere,1,1
+All terms including phrases,tension headache,medasr,1,1
+All terms including phrases,thyroid,cohere,9,9
+All terms including phrases,thyroid,medasr,9,7
+All terms including phrases,thyroxine,cohere,6,6
+All terms including phrases,thyroxine,medasr,6,1
+All terms including phrases,tia,cohere,5,4
+All terms including phrases,tia,medasr,5,4
+All terms including phrases,tinnitus,cohere,4,4
+All terms including phrases,tinnitus,medasr,4,2
+All terms including phrases,tonsil,cohere,1,1
+All terms including phrases,tonsil,medasr,1,1
+All terms including phrases,trimethoprim,cohere,3,3
+All terms including phrases,trimethoprim,medasr,3,3
+All terms including phrases,tuberculosis,cohere,2,2
+All terms including phrases,tuberculosis,medasr,2,2
+All terms including phrases,tumour,cohere,4,4
+All terms including phrases,tumour,medasr,4,1
+All terms including phrases,type two diabetes,cohere,4,4
+All terms including phrases,type two diabetes,medasr,4,1
+All terms including phrases,ultrasound,cohere,1,1
+All terms including phrases,ultrasound,medasr,1,1
+All terms including phrases,urinary tract infection,cohere,1,1
+All terms including phrases,urinary tract infection,medasr,1,1
+All terms including phrases,urination,cohere,1,1
+All terms including phrases,urination,medasr,1,0
+All terms including phrases,urine sample,cohere,3,3
+All terms including phrases,urine sample,medasr,3,1
+All terms including phrases,uti,cohere,3,3
+All terms including phrases,uti,medasr,3,3
+All terms including phrases,vaccination,cohere,1,1
+All terms including phrases,vaccination,medasr,1,0
+All terms including phrases,vaginal,cohere,4,4
+All terms including phrases,vaginal,medasr,4,4
+All terms including phrases,ventolin,cohere,8,6
+All terms including phrases,ventolin,medasr,8,5
+All terms including phrases,viral,cohere,9,9
+All terms including phrases,viral,medasr,9,9
+All terms including phrases,wheezing,cohere,6,6
+All terms including phrases,wheezing,medasr,6,5
+All terms including phrases,x-ray,cohere,1,1
+All terms including phrases,x-ray,medasr,1,1
+All terms including phrases,xanax,cohere,1,1
+All terms including phrases,xanax,medasr,1,1
+Clinical phrases,allergic reaction,cohere,7,7
+Clinical phrases,allergic reaction,medasr,7,7
+Clinical phrases,anti-inflammatory,cohere,7,7
+Clinical phrases,anti-inflammatory,medasr,7,5
+Clinical phrases,bell's palsy,cohere,1,1
+Clinical phrases,bell's palsy,medasr,1,0
+Clinical phrases,blood clot,cohere,1,1
+Clinical phrases,blood clot,medasr,1,0
+Clinical phrases,blood pressure,cohere,21,21
+Clinical phrases,blood pressure,medasr,21,14
+Clinical phrases,blood test,cohere,27,26
+Clinical phrases,blood test,medasr,27,18
+Clinical phrases,chest infection,cohere,8,8
+Clinical phrases,chest infection,medasr,8,8
+Clinical phrases,chest pain,cohere,23,23
+Clinical phrases,chest pain,medasr,23,16
+Clinical phrases,heart attack,cohere,12,12
+Clinical phrases,heart attack,medasr,12,8
+Clinical phrases,heart failure,cohere,6,6
+Clinical phrases,heart failure,medasr,6,3
+Clinical phrases,heart rate,cohere,2,2
+Clinical phrases,heart rate,medasr,2,1
+Clinical phrases,high blood pressure,cohere,12,12
+Clinical phrases,high blood pressure,medasr,12,9
+Clinical phrases,multiple sclerosis,cohere,2,2
+Clinical phrases,multiple sclerosis,medasr,2,1
+Clinical phrases,oral rehydration salts,cohere,1,1
+Clinical phrases,oral rehydration salts,medasr,1,1
+Clinical phrases,peak flow,cohere,10,9
+Clinical phrases,peak flow,medasr,10,4
+Clinical phrases,pins and needles,cohere,6,6
+Clinical phrases,pins and needles,medasr,6,2
+Clinical phrases,rheumatoid arthritis,cohere,1,1
+Clinical phrases,rheumatoid arthritis,medasr,1,1
+Clinical phrases,shortness of breath,cohere,27,27
+Clinical phrases,shortness of breath,medasr,27,23
+Clinical phrases,side effect,cohere,4,4
+Clinical phrases,side effect,medasr,4,4
+Clinical phrases,tension headache,cohere,1,1
+Clinical phrases,tension headache,medasr,1,1
+Clinical phrases,type two diabetes,cohere,4,4
+Clinical phrases,type two diabetes,medasr,4,1
+Clinical phrases,urinary tract infection,cohere,1,1
+Clinical phrases,urinary tract infection,medasr,1,1
+Clinical phrases,urine sample,cohere,3,3
+Clinical phrases,urine sample,medasr,3,1
+Clinical phrases,x-ray,cohere,1,1
+Clinical phrases,x-ray,medasr,1,1
+Clinical words,abdominal,cohere,11,11
+Clinical words,abdominal,medasr,11,10
+Clinical words,aerosinusitis,cohere,1,1
+Clinical words,aerosinusitis,medasr,1,0
+Clinical words,airway,cohere,1,1
+Clinical words,airway,medasr,1,1
+Clinical words,allergic,cohere,28,28
+Clinical words,allergic,medasr,28,18
+Clinical words,allergy,cohere,77,77
+Clinical words,allergy,medasr,77,39
+Clinical words,anaemia,cohere,2,2
+Clinical words,anaemia,medasr,2,2
+Clinical words,analgesia,cohere,1,1
+Clinical words,analgesia,medasr,1,1
+Clinical words,anaphylactic,cohere,5,5
+Clinical words,anaphylactic,medasr,5,5
+Clinical words,anaphylaxis,cohere,1,1
+Clinical words,anaphylaxis,medasr,1,1
+Clinical words,angina,cohere,2,2
+Clinical words,angina,medasr,2,2
+Clinical words,antibiotic,cohere,30,30
+Clinical words,antibiotic,medasr,30,24
+Clinical words,antibody,cohere,1,1
+Clinical words,antibody,medasr,1,1
+Clinical words,antihistamine,cohere,28,26
+Clinical words,antihistamine,medasr,28,12
+Clinical words,artery,cohere,1,1
+Clinical words,artery,medasr,1,1
+Clinical words,arthritis,cohere,2,2
+Clinical words,arthritis,medasr,2,2
+Clinical words,asthma,cohere,58,58
+Clinical words,asthma,medasr,58,33
+Clinical words,asthmatic,cohere,2,2
+Clinical words,asthmatic,medasr,2,1
+Clinical words,asymmetry,cohere,1,1
+Clinical words,asymmetry,medasr,1,1
+Clinical words,autoimmune,cohere,1,1
+Clinical words,autoimmune,medasr,1,1
+Clinical words,bacterial,cohere,4,4
+Clinical words,bacterial,medasr,4,4
+Clinical words,bicarbonate,cohere,1,1
+Clinical words,bicarbonate,medasr,1,1
+Clinical words,bladder,cohere,4,4
+Clinical words,bladder,medasr,4,3
+Clinical words,blanching,cohere,1,1
+Clinical words,blanching,medasr,1,1
+Clinical words,bursitis,cohere,1,1
+Clinical words,bursitis,medasr,1,1
+Clinical words,cancer,cohere,24,23
+Clinical words,cancer,medasr,24,11
+Clinical words,carotid,cohere,1,1
+Clinical words,carotid,medasr,1,1
+Clinical words,cartilage,cohere,1,1
+Clinical words,cartilage,medasr,1,0
+Clinical words,cholesterol,cohere,8,8
+Clinical words,cholesterol,medasr,8,8
+Clinical words,colon,cohere,2,2
+Clinical words,colon,medasr,2,1
+Clinical words,congestion,cohere,1,1
+Clinical words,congestion,medasr,1,1
+Clinical words,constipation,cohere,6,6
+Clinical words,constipation,medasr,6,4
+Clinical words,contraception,cohere,12,12
+Clinical words,contraception,medasr,12,2
+Clinical words,contraceptive,cohere,2,2
+Clinical words,contraceptive,medasr,2,1
+Clinical words,cystitis,cohere,1,1
+Clinical words,cystitis,medasr,1,1
+Clinical words,dehydration,cohere,2,2
+Clinical words,dehydration,medasr,2,2
+Clinical words,dengue,cohere,1,1
+Clinical words,dengue,medasr,1,0
+Clinical words,depression,cohere,4,4
+Clinical words,depression,medasr,4,3
+Clinical words,dermal,cohere,3,3
+Clinical words,dermal,medasr,3,0
+Clinical words,dermatitis,cohere,5,5
+Clinical words,dermatitis,medasr,5,3
+Clinical words,diabetes,cohere,28,28
+Clinical words,diabetes,medasr,28,13
+Clinical words,diabetic,cohere,4,4
+Clinical words,diabetic,medasr,4,0
+Clinical words,diarrhoea,cohere,55,55
+Clinical words,diarrhoea,medasr,55,32
+Clinical words,diuretic,cohere,1,1
+Clinical words,diuretic,medasr,1,0
+Clinical words,eardrum,cohere,2,2
+Clinical words,eardrum,medasr,2,1
+Clinical words,ecg,cohere,2,2
+Clinical words,ecg,medasr,2,2
+Clinical words,echocardiogram,cohere,1,1
+Clinical words,echocardiogram,medasr,1,0
+Clinical words,eczema,cohere,28,27
+Clinical words,eczema,medasr,28,14
+Clinical words,emollient,cohere,5,5
+Clinical words,emollient,medasr,5,0
+Clinical words,exacerbation,cohere,4,4
+Clinical words,exacerbation,medasr,4,2
+Clinical words,fatigue,cohere,3,3
+Clinical words,fatigue,medasr,3,3
+Clinical words,gait,cohere,1,1
+Clinical words,gait,medasr,1,1
+Clinical words,gastroenteritis,cohere,5,5
+Clinical words,gastroenteritis,medasr,5,4
+Clinical words,gout,cohere,1,1
+Clinical words,gout,medasr,1,1
+Clinical words,hayfever,cohere,15,15
+Clinical words,hayfever,medasr,15,5
+Clinical words,heartburn,cohere,2,2
+Clinical words,heartburn,medasr,2,1
+Clinical words,hepatitis,cohere,1,1
+Clinical words,hepatitis,medasr,1,0
+Clinical words,hrt,cohere,1,1
+Clinical words,hrt,medasr,1,1
+Clinical words,hypertension,cohere,9,9
+Clinical words,hypertension,medasr,9,6
+Clinical words,hyperthyroid,cohere,3,1
+Clinical words,hyperthyroid,medasr,3,1
+Clinical words,hyperthyroidism,cohere,2,0
+Clinical words,hyperthyroidism,medasr,2,0
+Clinical words,hypothyroid,cohere,1,1
+Clinical words,hypothyroid,medasr,1,1
+Clinical words,hypothyroidism,cohere,9,8
+Clinical words,hypothyroidism,medasr,9,5
+Clinical words,ibs,cohere,5,5
+Clinical words,ibs,medasr,5,1
+Clinical words,indigestion,cohere,1,1
+Clinical words,indigestion,medasr,1,1
+Clinical words,inflammation,cohere,4,4
+Clinical words,inflammation,medasr,4,4
+Clinical words,inhaler,cohere,47,44
+Clinical words,inhaler,medasr,47,30
+Clinical words,inspiratory,cohere,1,1
+Clinical words,inspiratory,medasr,1,1
+Clinical words,intubation,cohere,1,1
+Clinical words,intubation,medasr,1,0
+Clinical words,ischaemic,cohere,1,1
+Clinical words,ischaemic,medasr,1,1
+Clinical words,labyrinthitis,cohere,2,2
+Clinical words,labyrinthitis,medasr,2,1
+Clinical words,lasik,cohere,1,1
+Clinical words,lasik,medasr,1,1
+Clinical words,ligament,cohere,1,1
+Clinical words,ligament,medasr,1,1
+Clinical words,lupus,cohere,1,1
+Clinical words,lupus,medasr,1,1
+Clinical words,lyme,cohere,2,1
+Clinical words,lyme,medasr,2,0
+Clinical words,malaria,cohere,3,3
+Clinical words,malaria,medasr,3,1
+Clinical words,meningitis,cohere,4,4
+Clinical words,meningitis,medasr,4,4
+Clinical words,menstrual,cohere,6,6
+Clinical words,menstrual,medasr,6,3
+Clinical words,migraine,cohere,49,49
+Clinical words,migraine,medasr,49,34
+Clinical words,mucus,cohere,4,4
+Clinical words,mucus,medasr,4,0
+Clinical words,nausea,cohere,35,35
+Clinical words,nausea,medasr,35,32
+Clinical words,neurofibromatosis,cohere,1,1
+Clinical words,neurofibromatosis,medasr,1,0
+Clinical words,neurological,cohere,5,5
+Clinical words,neurological,medasr,5,4
+Clinical words,neurology,cohere,1,1
+Clinical words,neurology,medasr,1,1
+Clinical words,nkda,cohere,1,1
+Clinical words,nkda,medasr,1,1
+Clinical words,osteoarthritis,cohere,3,3
+Clinical words,osteoarthritis,medasr,3,2
+Clinical words,osteoporosis,cohere,1,1
+Clinical words,osteoporosis,medasr,1,0
+Clinical words,ovarian,cohere,1,1
+Clinical words,ovarian,medasr,1,1
+Clinical words,palpitation,cohere,9,9
+Clinical words,palpitation,medasr,9,6
+Clinical words,palsy,cohere,1,1
+Clinical words,palsy,medasr,1,0
+Clinical words,phlegm,cohere,7,7
+Clinical words,phlegm,medasr,7,3
+Clinical words,pneumonia,cohere,1,1
+Clinical words,pneumonia,medasr,1,1
+Clinical words,polyp,cohere,2,2
+Clinical words,polyp,medasr,2,0
+Clinical words,probiotic,cohere,1,1
+Clinical words,probiotic,medasr,1,1
+Clinical words,prophylactic,cohere,2,2
+Clinical words,prophylactic,medasr,2,2
+Clinical words,psychiatric,cohere,1,1
+Clinical words,psychiatric,medasr,1,1
+Clinical words,reflux,cohere,2,1
+Clinical words,reflux,medasr,2,1
+Clinical words,rehydration,cohere,3,3
+Clinical words,rehydration,medasr,3,3
+Clinical words,respiratory,cohere,1,1
+Clinical words,respiratory,medasr,1,1
+Clinical words,rheumatoid,cohere,1,1
+Clinical words,rheumatoid,medasr,1,1
+Clinical words,rheumatological,cohere,1,1
+Clinical words,rheumatological,medasr,1,1
+Clinical words,rheumatology,cohere,1,1
+Clinical words,rheumatology,medasr,1,1
+Clinical words,sclerosis,cohere,2,2
+Clinical words,sclerosis,medasr,2,1
+Clinical words,seizure,cohere,2,2
+Clinical words,seizure,medasr,2,2
+Clinical words,septic,cohere,1,1
+Clinical words,septic,medasr,1,1
+Clinical words,sinus,cohere,3,3
+Clinical words,sinus,medasr,3,2
+Clinical words,sle,cohere,2,2
+Clinical words,sle,medasr,2,0
+Clinical words,sputum,cohere,1,1
+Clinical words,sputum,medasr,1,0
+Clinical words,steroid,cohere,26,26
+Clinical words,steroid,medasr,26,18
+Clinical words,steroidal,cohere,1,1
+Clinical words,steroidal,medasr,1,0
+Clinical words,stethoscope,cohere,1,1
+Clinical words,stethoscope,medasr,1,0
+Clinical words,stridor,cohere,1,1
+Clinical words,stridor,medasr,1,1
+Clinical words,stroke,cohere,17,17
+Clinical words,stroke,medasr,17,13
+Clinical words,thyroid,cohere,9,9
+Clinical words,thyroid,medasr,9,7
+Clinical words,tia,cohere,5,4
+Clinical words,tia,medasr,5,4
+Clinical words,tinnitus,cohere,4,4
+Clinical words,tinnitus,medasr,4,2
+Clinical words,tonsil,cohere,1,1
+Clinical words,tonsil,medasr,1,1
+Clinical words,tuberculosis,cohere,2,2
+Clinical words,tuberculosis,medasr,2,2
+Clinical words,tumour,cohere,4,4
+Clinical words,tumour,medasr,4,1
+Clinical words,ultrasound,cohere,1,1
+Clinical words,ultrasound,medasr,1,1
+Clinical words,urinary,cohere,1,1
+Clinical words,urinary,medasr,1,1
+Clinical words,urination,cohere,1,1
+Clinical words,urination,medasr,1,0
+Clinical words,uti,cohere,3,3
+Clinical words,uti,medasr,3,3
+Clinical words,vaccination,cohere,1,1
+Clinical words,vaccination,medasr,1,0
+Clinical words,vaginal,cohere,4,4
+Clinical words,vaginal,medasr,4,4
+Clinical words,viral,cohere,9,9
+Clinical words,viral,medasr,9,9
+Clinical words,wheezing,cohere,6,6
+Clinical words,wheezing,medasr,6,5
+Medical words,abdominal,cohere,11,11
+Medical words,abdominal,medasr,11,10
+Medical words,acetaminophen,cohere,1,1
+Medical words,acetaminophen,medasr,1,1
+Medical words,aerosinusitis,cohere,1,1
+Medical words,aerosinusitis,medasr,1,0
+Medical words,airway,cohere,1,1
+Medical words,airway,medasr,1,1
+Medical words,aleve,cohere,2,2
+Medical words,aleve,medasr,2,1
+Medical words,allergic,cohere,28,28
+Medical words,allergic,medasr,28,18
+Medical words,allergy,cohere,77,77
+Medical words,allergy,medasr,77,39
+Medical words,amlodipine,cohere,1,1
+Medical words,amlodipine,medasr,1,1
+Medical words,amoxicillin,cohere,7,7
+Medical words,amoxicillin,medasr,7,2
+Medical words,anaemia,cohere,2,2
+Medical words,anaemia,medasr,2,2
+Medical words,analgesia,cohere,1,1
+Medical words,analgesia,medasr,1,1
+Medical words,anaphylactic,cohere,5,5
+Medical words,anaphylactic,medasr,5,5
+Medical words,anaphylaxis,cohere,1,1
+Medical words,anaphylaxis,medasr,1,1
+Medical words,angina,cohere,2,2
+Medical words,angina,medasr,2,2
+Medical words,antibiotic,cohere,30,30
+Medical words,antibiotic,medasr,30,24
+Medical words,antibody,cohere,1,1
+Medical words,antibody,medasr,1,1
+Medical words,antihistamine,cohere,28,26
+Medical words,antihistamine,medasr,28,12
+Medical words,artery,cohere,1,1
+Medical words,artery,medasr,1,1
+Medical words,arthritis,cohere,2,2
+Medical words,arthritis,medasr,2,2
+Medical words,aspirin,cohere,11,10
+Medical words,aspirin,medasr,11,7
+Medical words,asthma,cohere,58,58
+Medical words,asthma,medasr,58,33
+Medical words,asthmatic,cohere,2,2
+Medical words,asthmatic,medasr,2,1
+Medical words,asymmetry,cohere,1,1
+Medical words,asymmetry,medasr,1,1
+Medical words,autoimmune,cohere,1,1
+Medical words,autoimmune,medasr,1,1
+Medical words,bacterial,cohere,4,4
+Medical words,bacterial,medasr,4,4
+Medical words,bactroban,cohere,1,0
+Medical words,bactroban,medasr,1,0
+Medical words,betnovate,cohere,1,0
+Medical words,betnovate,medasr,1,0
+Medical words,bicarbonate,cohere,1,1
+Medical words,bicarbonate,medasr,1,1
+Medical words,bisoprolol,cohere,2,0
+Medical words,bisoprolol,medasr,2,0
+Medical words,bladder,cohere,4,4
+Medical words,bladder,medasr,4,3
+Medical words,blanching,cohere,1,1
+Medical words,blanching,medasr,1,1
+Medical words,bursitis,cohere,1,1
+Medical words,bursitis,medasr,1,1
+Medical words,cancer,cohere,24,23
+Medical words,cancer,medasr,24,11
+Medical words,carotid,cohere,1,1
+Medical words,carotid,medasr,1,1
+Medical words,cartilage,cohere,1,1
+Medical words,cartilage,medasr,1,0
+Medical words,cetirizine,cohere,2,0
+Medical words,cetirizine,medasr,2,1
+Medical words,cetraben,cohere,1,0
+Medical words,cetraben,medasr,1,0
+Medical words,chlorphenamine,cohere,1,1
+Medical words,chlorphenamine,medasr,1,0
+Medical words,cholesterol,cohere,8,8
+Medical words,cholesterol,medasr,8,8
+Medical words,clenil,cohere,13,0
+Medical words,clenil,medasr,13,0
+Medical words,clindamycin,cohere,5,5
+Medical words,clindamycin,medasr,5,3
+Medical words,co-codamol,cohere,1,1
+Medical words,co-codamol,medasr,1,0
+Medical words,codeine,cohere,3,3
+Medical words,codeine,medasr,3,2
+Medical words,colon,cohere,2,2
+Medical words,colon,medasr,2,1
+Medical words,congestion,cohere,1,1
+Medical words,congestion,medasr,1,1
+Medical words,constipation,cohere,6,6
+Medical words,constipation,medasr,6,4
+Medical words,contraception,cohere,12,12
+Medical words,contraception,medasr,12,2
+Medical words,contraceptive,cohere,2,2
+Medical words,contraceptive,medasr,2,1
+Medical words,cystitis,cohere,1,1
+Medical words,cystitis,medasr,1,1
+Medical words,dehydration,cohere,2,2
+Medical words,dehydration,medasr,2,2
+Medical words,dengue,cohere,1,1
+Medical words,dengue,medasr,1,0
+Medical words,depression,cohere,4,4
+Medical words,depression,medasr,4,3
+Medical words,dermal,cohere,3,3
+Medical words,dermal,medasr,3,0
+Medical words,dermatitis,cohere,5,5
+Medical words,dermatitis,medasr,5,3
+Medical words,diabetes,cohere,28,28
+Medical words,diabetes,medasr,28,13
+Medical words,diabetic,cohere,4,4
+Medical words,diabetic,medasr,4,0
+Medical words,diarrhoea,cohere,55,55
+Medical words,diarrhoea,medasr,55,32
+Medical words,dioralyte,cohere,6,0
+Medical words,dioralyte,medasr,6,0
+Medical words,diprobase,cohere,1,0
+Medical words,diprobase,medasr,1,0
+Medical words,diprovate,cohere,1,1
+Medical words,diprovate,medasr,1,0
+Medical words,diuretic,cohere,1,1
+Medical words,diuretic,medasr,1,0
+Medical words,eardrum,cohere,2,2
+Medical words,eardrum,medasr,2,1
+Medical words,ecg,cohere,2,2
+Medical words,ecg,medasr,2,2
+Medical words,echocardiogram,cohere,1,1
+Medical words,echocardiogram,medasr,1,0
+Medical words,eczema,cohere,28,27
+Medical words,eczema,medasr,28,14
+Medical words,emollient,cohere,5,5
+Medical words,emollient,medasr,5,0
+Medical words,epipen,cohere,1,1
+Medical words,epipen,medasr,1,0
+Medical words,exacerbation,cohere,4,4
+Medical words,exacerbation,medasr,4,2
+Medical words,fatigue,cohere,3,3
+Medical words,fatigue,medasr,3,3
+Medical words,fexofenadine,cohere,2,0
+Medical words,fexofenadine,medasr,2,1
+Medical words,furosemide,cohere,3,0
+Medical words,furosemide,medasr,3,2
+Medical words,gait,cohere,1,1
+Medical words,gait,medasr,1,1
+Medical words,gastroenteritis,cohere,5,5
+Medical words,gastroenteritis,medasr,5,4
+Medical words,gout,cohere,1,1
+Medical words,gout,medasr,1,1
+Medical words,hayfever,cohere,15,15
+Medical words,hayfever,medasr,15,5
+Medical words,heartburn,cohere,2,2
+Medical words,heartburn,medasr,2,1
+Medical words,hepatitis,cohere,1,1
+Medical words,hepatitis,medasr,1,0
+Medical words,hrt,cohere,1,1
+Medical words,hrt,medasr,1,1
+Medical words,hydrocortisone,cohere,6,6
+Medical words,hydrocortisone,medasr,6,3
+Medical words,hypertension,cohere,9,9
+Medical words,hypertension,medasr,9,6
+Medical words,hyperthyroid,cohere,3,1
+Medical words,hyperthyroid,medasr,3,1
+Medical words,hyperthyroidism,cohere,2,0
+Medical words,hyperthyroidism,medasr,2,0
+Medical words,hypothyroid,cohere,1,1
+Medical words,hypothyroid,medasr,1,1
+Medical words,hypothyroidism,cohere,9,8
+Medical words,hypothyroidism,medasr,9,5
+Medical words,ibs,cohere,5,5
+Medical words,ibs,medasr,5,1
+Medical words,ibuprofen,cohere,42,41
+Medical words,ibuprofen,medasr,42,33
+Medical words,implanon,cohere,9,6
+Medical words,implanon,medasr,9,4
+Medical words,indigestion,cohere,1,1
+Medical words,indigestion,medasr,1,1
+Medical words,inflammation,cohere,4,4
+Medical words,inflammation,medasr,4,4
+Medical words,inhaler,cohere,47,44
+Medical words,inhaler,medasr,47,30
+Medical words,inspiratory,cohere,1,1
+Medical words,inspiratory,medasr,1,1
+Medical words,intubation,cohere,1,1
+Medical words,intubation,medasr,1,0
+Medical words,ischaemic,cohere,1,1
+Medical words,ischaemic,medasr,1,1
+Medical words,labyrinthitis,cohere,2,2
+Medical words,labyrinthitis,medasr,2,1
+Medical words,lasik,cohere,1,1
+Medical words,lasik,medasr,1,1
+Medical words,lemsip,cohere,1,1
+Medical words,lemsip,medasr,1,0
+Medical words,lexapro,cohere,2,0
+Medical words,lexapro,medasr,2,2
+Medical words,ligament,cohere,1,1
+Medical words,ligament,medasr,1,1
+Medical words,lisinopril,cohere,6,3
+Medical words,lisinopril,medasr,6,3
+Medical words,loratadine,cohere,3,2
+Medical words,loratadine,medasr,3,3
+Medical words,losartan,cohere,1,1
+Medical words,losartan,medasr,1,1
+Medical words,lupus,cohere,1,1
+Medical words,lupus,medasr,1,1
+Medical words,lyme,cohere,2,1
+Medical words,lyme,medasr,2,0
+Medical words,malaria,cohere,3,3
+Medical words,malaria,medasr,3,1
+Medical words,mebeverine,cohere,3,0
+Medical words,mebeverine,medasr,3,0
+Medical words,melatonin,cohere,4,4
+Medical words,melatonin,medasr,4,4
+Medical words,meningitis,cohere,4,4
+Medical words,meningitis,medasr,4,4
+Medical words,menstrual,cohere,6,6
+Medical words,menstrual,medasr,6,3
+Medical words,metformin,cohere,6,6
+Medical words,metformin,medasr,6,2
+Medical words,methotrexate,cohere,5,5
+Medical words,methotrexate,medasr,5,0
+Medical words,metoprolol,cohere,1,1
+Medical words,metoprolol,medasr,1,1
+Medical words,microgynon,cohere,3,3
+Medical words,microgynon,medasr,3,0
+Medical words,migraine,cohere,49,49
+Medical words,migraine,medasr,49,34
+Medical words,morphine,cohere,1,1
+Medical words,morphine,medasr,1,1
+Medical words,mucus,cohere,4,4
+Medical words,mucus,medasr,4,0
+Medical words,naproxen,cohere,3,3
+Medical words,naproxen,medasr,3,3
+Medical words,nausea,cohere,35,35
+Medical words,nausea,medasr,35,32
+Medical words,neurofibromatosis,cohere,1,1
+Medical words,neurofibromatosis,medasr,1,0
+Medical words,neurological,cohere,5,5
+Medical words,neurological,medasr,5,4
+Medical words,neurology,cohere,1,1
+Medical words,neurology,medasr,1,1
+Medical words,nitrofurantoin,cohere,2,2
+Medical words,nitrofurantoin,medasr,2,2
+Medical words,nkda,cohere,1,1
+Medical words,nkda,medasr,1,1
+Medical words,nurofen,cohere,2,2
+Medical words,nurofen,medasr,2,0
+Medical words,osteoarthritis,cohere,3,3
+Medical words,osteoarthritis,medasr,3,2
+Medical words,osteoporosis,cohere,1,1
+Medical words,osteoporosis,medasr,1,0
+Medical words,ovarian,cohere,1,1
+Medical words,ovarian,medasr,1,1
+Medical words,palpitation,cohere,9,9
+Medical words,palpitation,medasr,9,6
+Medical words,palsy,cohere,1,1
+Medical words,palsy,medasr,1,0
+Medical words,paracetamol,cohere,36,36
+Medical words,paracetamol,medasr,36,1
+Medical words,penicillin,cohere,4,4
+Medical words,penicillin,medasr,4,4
+Medical words,phlegm,cohere,7,7
+Medical words,phlegm,medasr,7,3
+Medical words,piriton,cohere,4,0
+Medical words,piriton,medasr,4,0
+Medical words,pneumonia,cohere,1,1
+Medical words,pneumonia,medasr,1,1
+Medical words,polyp,cohere,2,2
+Medical words,polyp,medasr,2,0
+Medical words,probiotic,cohere,1,1
+Medical words,probiotic,medasr,1,1
+Medical words,prophylactic,cohere,2,2
+Medical words,prophylactic,medasr,2,2
+Medical words,psychiatric,cohere,1,1
+Medical words,psychiatric,medasr,1,1
+Medical words,reflux,cohere,2,1
+Medical words,reflux,medasr,2,1
+Medical words,rehydration,cohere,3,3
+Medical words,rehydration,medasr,3,3
+Medical words,rennie,cohere,2,2
+Medical words,rennie,medasr,2,0
+Medical words,respiratory,cohere,1,1
+Medical words,respiratory,medasr,1,1
+Medical words,rheumatoid,cohere,1,1
+Medical words,rheumatoid,medasr,1,1
+Medical words,rheumatological,cohere,1,1
+Medical words,rheumatological,medasr,1,1
+Medical words,rheumatology,cohere,1,1
+Medical words,rheumatology,medasr,1,1
+Medical words,salbutamol,cohere,10,8
+Medical words,salbutamol,medasr,10,0
+Medical words,sclerosis,cohere,2,2
+Medical words,sclerosis,medasr,2,1
+Medical words,seizure,cohere,2,2
+Medical words,seizure,medasr,2,2
+Medical words,septic,cohere,1,1
+Medical words,septic,medasr,1,1
+Medical words,seroxat,cohere,1,0
+Medical words,seroxat,medasr,1,0
+Medical words,sertraline,cohere,3,1
+Medical words,sertraline,medasr,3,1
+Medical words,sinus,cohere,3,3
+Medical words,sinus,medasr,3,2
+Medical words,sle,cohere,2,2
+Medical words,sle,medasr,2,0
+Medical words,sputum,cohere,1,1
+Medical words,sputum,medasr,1,0
+Medical words,steroid,cohere,26,26
+Medical words,steroid,medasr,26,18
+Medical words,steroidal,cohere,1,1
+Medical words,steroidal,medasr,1,0
+Medical words,stethoscope,cohere,1,1
+Medical words,stethoscope,medasr,1,0
+Medical words,stridor,cohere,1,1
+Medical words,stridor,medasr,1,1
+Medical words,stroke,cohere,17,17
+Medical words,stroke,medasr,17,13
+Medical words,thyroid,cohere,9,9
+Medical words,thyroid,medasr,9,7
+Medical words,thyroxine,cohere,6,6
+Medical words,thyroxine,medasr,6,1
+Medical words,tia,cohere,5,4
+Medical words,tia,medasr,5,4
+Medical words,tinnitus,cohere,4,4
+Medical words,tinnitus,medasr,4,2
+Medical words,tonsil,cohere,1,1
+Medical words,tonsil,medasr,1,1
+Medical words,trimethoprim,cohere,3,3
+Medical words,trimethoprim,medasr,3,3
+Medical words,tuberculosis,cohere,2,2
+Medical words,tuberculosis,medasr,2,2
+Medical words,tumour,cohere,4,4
+Medical words,tumour,medasr,4,1
+Medical words,ultrasound,cohere,1,1
+Medical words,ultrasound,medasr,1,1
+Medical words,urinary,cohere,1,1
+Medical words,urinary,medasr,1,1
+Medical words,urination,cohere,1,1
+Medical words,urination,medasr,1,0
+Medical words,uti,cohere,3,3
+Medical words,uti,medasr,3,3
+Medical words,vaccination,cohere,1,1
+Medical words,vaccination,medasr,1,0
+Medical words,vaginal,cohere,4,4
+Medical words,vaginal,medasr,4,4
+Medical words,ventolin,cohere,8,6
+Medical words,ventolin,medasr,8,5
+Medical words,viral,cohere,9,9
+Medical words,viral,medasr,9,9
+Medical words,wheezing,cohere,6,6
+Medical words,wheezing,medasr,6,5
+Medical words,xanax,cohere,1,1
+Medical words,xanax,medasr,1,1
+Named medicines,acetaminophen,cohere,1,1
+Named medicines,acetaminophen,medasr,1,1
+Named medicines,aleve,cohere,2,2
+Named medicines,aleve,medasr,2,1
+Named medicines,amlodipine,cohere,1,1
+Named medicines,amlodipine,medasr,1,1
+Named medicines,amoxicillin,cohere,7,7
+Named medicines,amoxicillin,medasr,7,2
+Named medicines,aspirin,cohere,11,10
+Named medicines,aspirin,medasr,11,7
+Named medicines,bactroban,cohere,1,0
+Named medicines,bactroban,medasr,1,0
+Named medicines,betnovate,cohere,1,0
+Named medicines,betnovate,medasr,1,0
+Named medicines,bisoprolol,cohere,2,0
+Named medicines,bisoprolol,medasr,2,0
+Named medicines,cetirizine,cohere,2,0
+Named medicines,cetirizine,medasr,2,1
+Named medicines,cetraben,cohere,1,0
+Named medicines,cetraben,medasr,1,0
+Named medicines,chlorphenamine,cohere,1,1
+Named medicines,chlorphenamine,medasr,1,0
+Named medicines,clenil,cohere,13,0
+Named medicines,clenil,medasr,13,0
+Named medicines,clindamycin,cohere,5,5
+Named medicines,clindamycin,medasr,5,3
+Named medicines,co-codamol,cohere,1,1
+Named medicines,co-codamol,medasr,1,0
+Named medicines,codeine,cohere,3,3
+Named medicines,codeine,medasr,3,2
+Named medicines,dioralyte,cohere,6,0
+Named medicines,dioralyte,medasr,6,0
+Named medicines,diprobase,cohere,1,0
+Named medicines,diprobase,medasr,1,0
+Named medicines,diprovate,cohere,1,1
+Named medicines,diprovate,medasr,1,0
+Named medicines,epipen,cohere,1,1
+Named medicines,epipen,medasr,1,0
+Named medicines,fexofenadine,cohere,2,0
+Named medicines,fexofenadine,medasr,2,1
+Named medicines,furosemide,cohere,3,0
+Named medicines,furosemide,medasr,3,2
+Named medicines,hydrocortisone,cohere,6,6
+Named medicines,hydrocortisone,medasr,6,3
+Named medicines,ibuprofen,cohere,42,41
+Named medicines,ibuprofen,medasr,42,33
+Named medicines,implanon,cohere,9,6
+Named medicines,implanon,medasr,9,4
+Named medicines,lemsip,cohere,1,1
+Named medicines,lemsip,medasr,1,0
+Named medicines,lexapro,cohere,2,0
+Named medicines,lexapro,medasr,2,2
+Named medicines,lisinopril,cohere,6,3
+Named medicines,lisinopril,medasr,6,3
+Named medicines,loratadine,cohere,3,2
+Named medicines,loratadine,medasr,3,3
+Named medicines,losartan,cohere,1,1
+Named medicines,losartan,medasr,1,1
+Named medicines,mebeverine,cohere,3,0
+Named medicines,mebeverine,medasr,3,0
+Named medicines,melatonin,cohere,4,4
+Named medicines,melatonin,medasr,4,4
+Named medicines,metformin,cohere,6,6
+Named medicines,metformin,medasr,6,2
+Named medicines,methotrexate,cohere,5,5
+Named medicines,methotrexate,medasr,5,0
+Named medicines,metoprolol,cohere,1,1
+Named medicines,metoprolol,medasr,1,1
+Named medicines,microgynon,cohere,3,3
+Named medicines,microgynon,medasr,3,0
+Named medicines,morphine,cohere,1,1
+Named medicines,morphine,medasr,1,1
+Named medicines,naproxen,cohere,3,3
+Named medicines,naproxen,medasr,3,3
+Named medicines,nitrofurantoin,cohere,2,2
+Named medicines,nitrofurantoin,medasr,2,2
+Named medicines,nurofen,cohere,2,2
+Named medicines,nurofen,medasr,2,0
+Named medicines,paracetamol,cohere,36,36
+Named medicines,paracetamol,medasr,36,1
+Named medicines,penicillin,cohere,4,4
+Named medicines,penicillin,medasr,4,4
+Named medicines,piriton,cohere,4,0
+Named medicines,piriton,medasr,4,0
+Named medicines,rennie,cohere,2,2
+Named medicines,rennie,medasr,2,0
+Named medicines,salbutamol,cohere,10,8
+Named medicines,salbutamol,medasr,10,0
+Named medicines,seroxat,cohere,1,0
+Named medicines,seroxat,medasr,1,0
+Named medicines,sertraline,cohere,3,1
+Named medicines,sertraline,medasr,3,1
+Named medicines,thyroxine,cohere,6,6
+Named medicines,thyroxine,medasr,6,1
+Named medicines,trimethoprim,cohere,3,3
+Named medicines,trimethoprim,medasr,3,3
+Named medicines,ventolin,cohere,8,6
+Named medicines,ventolin,medasr,8,5
+Named medicines,xanax,cohere,1,1
+Named medicines,xanax,medasr,1,1

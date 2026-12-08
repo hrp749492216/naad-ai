@@ -1,0 +1,7 @@
+.venv*/
+.gpu.lock
+dataset/
+models/
+runs/
+**/__pycache__/
+.DS_Store

@@ -1,0 +1,5 @@
+model,recordings,audio_hours,exactly_two_speakers,exactly_two_at_least_1s,both_role_recordings,all_anchored_words,candidates,points,correct,wrong_single,no_speaker,simultaneous,point_accuracy
+original_default,272,51.90375484375,271,271,228,8671,30611,7931,7904,11,1,15,0.9965956373723364
+tuned_default,272,51.90375484375,267,269,228,8671,30611,7931,7844,11,0,76,0.9890303870886396
+original_locked,272,51.90375484375,172,237,228,8671,30611,7931,7769,10,0,152,0.9795738242340184
+tuned_locked,272,51.90375484375,268,270,228,8671,30611,7931,7860,11,0,60,0.991047787164292
