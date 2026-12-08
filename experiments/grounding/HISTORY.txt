@@ -1,0 +1,155 @@
+GROUNDING THE MEDGEMMA 2 SOAP DRAFT IN THE DIARIZED TRANSCRIPT
+What we started with, what we tried, and what each step showed, in order.
+
+This file is updated after each experiment. Later sections are added at the end.
+All numbers come from files in this folder or from the ten-visit replay package.
+
+
+0. FIXED SETUP
+
+Task: turn the transcript of one visit into a draft SOAP note (Subjective,
+Objective, Assessment, Plan) for a clinician to review.
+
+Data: PriMock57, 57 simulated primary-care consultations played by clinicians
+and actors. No real patients. Transcripts come from the Naad AI pipeline
+(Cohere Transcribe 2 for words, the original Nemotron 3 diarizer for speakers).
+Speaker labels are anonymous ("Speaker 1", "Speaker 2", "Speaker 1+2" for
+overlap) and are sometimes wrong.
+
+Note writer: medgemma2:26b-q4_K_M on Ollama 0.40.12, one GeForce RTX 5090.
+Temperature 0, seed 111, 16,384-token context, 720-token output limit,
+thinking off. Settings and model digest: reference/note-settings.json.
+The same settings are used in every arm below. Only the prompts and the number
+of passes change.
+
+Context use: a full request is 2,300 to 5,000 tokens (15 to 31 percent of the
+16,384-token window). No output came near the 720-token limit. Lost details
+are therefore not truncation.
+
+"Grounded" here means two things, measured separately:
+  - the note says nothing the transcript does not support, and
+  - the note keeps the clinically important things that were said.
+
+
+1. STARTING POINT: THE ORIGINAL PROMPT
+
+Text: prompts/original.txt. It produced the 57 drafts in the benchmark report.
+A first read of ten drafts (day 1, consultations 1 to 10) found repeated
+problems: a possibility written as a decision, a question written as an
+answer, an unclear drug name completed, a patient report written as an
+examination finding, and clinician advice left out.
+
+
+2. THE TEN-VISIT CHECKLIST
+
+From those ten drafts, 50 pass/fail checks were written:
+  - 30 targeted checks (3 per visit) on things the original draft got wrong;
+  - 20 retention checks (2 per visit) on things the original draft got right.
+Original prompt: 1 of 30 targeted, 20 of 20 retention.
+
+Limit to keep in mind: the checks were chosen from the original draft's own
+results. Any change in wording will tend to pass some targeted checks and fail
+some retention checks, even if it is no better overall.
+
+
+3. FIRST ATTEMPT: PROMPT V1, A SELF-CHECK, AND TWO DECISION MODELS
+
+Prompt v1 (prompts/v1-grounded.txt) added rules for the problems seen in the
+ten visits. A second pass (prompts/selfcheck-revise.txt) asked MedGemma to
+audit and rewrite its own draft. Two decision models then acted as independent
+reviewers: Laya and Karpo read the transcript and the first draft and flagged
+statements or topics to recheck, and MedGemma revised with those flags.
+
+Ten scored visits, same checklist:
+
+  arm                         targeted (30)   retention (20)
+  original prompt                   1              20
+  prompt v1                        11              18
+  v1 + self-check                  12              18
+  v1 + Laya flags                  12              18
+  v1 + Karpo flags                 13              18
+
+What the detail shows:
+  - Laya raised 24 flags on 5 visits. MedGemma returned exactly the same note
+    as the plain self-check in all 10 visits. No effect.
+  - Karpo raised 5 flags on 4 visits. All 5 pointed at real problems. The note
+    changed in 3 visits and one more check passed. One check is not a
+    difference we can trust.
+  - Both lost retention details are medication schedules. No second pass
+    restored them.
+  - Many of the checks still failing are omissions (advice or a time frame
+    that was said and is missing from the note). A reviewer that only checks
+    the statements in the draft cannot see what is missing.
+  - v1 was written and scored on the same ten visits, so 11 of 30 is an
+    optimistic number.
+
+
+4. SECOND ATTEMPT: PROMPT V2, TESTED ON VISITS IT WAS NOT WRITTEN ON
+
+Review of v1 found: "check before writing" steps that cannot run with thinking
+off; no safe way to write an unclear detail (so the model drops it); only
+patient corrections covered, not a clinician correcting a dose; "concise"
+competing with a long list of required fields; rules phrased as abstractions
+of single test cases.
+
+Prompt v2 was written to address these: rules for reading a diarized
+transcript, a third path for unclear details ("name unclear" instead of guess
+or drop), a status label on each Plan line, and a rule that brevity never
+removes a medicine instruction, allergy, test, follow-up or warning symptom.
+
+Method for all tests from here on: blind audit. For each visit an independent
+reviewer (an LLM agent that does not know which prompt wrote which note) first
+lists the key clinical facts stated in the transcript, then marks each fact in
+each note as correct, distorted or missing, and lists every unsupported
+statement (fabricated, overstated, misattributed, wrong). Notes are shown
+under shuffled letters. One reviewer per visit; no second rater.
+
+Three rounds, each on four visits not used before (results/pilot-rounds.csv):
+
+  round  machine    v2 version   key facts correct          unsupported
+                                 original  v1    v2         original v1  v2
+  1      Mac        first draft  82%       78%   90%        4        5   2
+  2      RTX 5090   rev 1        79%       81%   85%        8        5   7
+  3      RTX 5090   final        75%       72%   70%        8        8   7
+
+Round 1 ran on a Mac by mistake. The Mac serves the same model digest, but
+every Mac note differed from the RTX 5090 note for the same request, so round
+1 does not count. On the RTX 5090 the runner reproduced the historical drafts
+of the original prompt byte for byte.
+
+Between rounds, v2 was revised to fix what the reviewers found:
+  rev 1    Assessment must carry the clinician's hedge; Plan labels defined;
+           separate lines for expected course, follow-up, return-sooner.
+  rev 2    the model was filling every Plan label ("Return sooner if: not
+           stated", over-the-counter ibuprofen under "Prescribed"); labels are
+           now used only when the transcript has an item for them.
+  final    "Expected course" renamed "Expected recovery" and restricted to a
+           stated recovery time.
+
+RTX 5090 rounds pooled (8 visits):
+
+  prompt     key facts correct   unsupported  (fabricated / wrong)
+  original   177/230 = 77%       16           (3 / 5)
+  v1         176/230 = 77%       13           (6 / 3)
+  v2         178/230 = 77%       14           (0 / 9)
+
+Reading: on visits they were not written on, the three prompts keep the same
+share of key facts and make a similar number of unsupported statements. v2
+made no fabricated statements but introduced a new error, the wrong status
+label on a Plan line. v1 shows no advantage over the original prompt here.
+Differences of this size are within the noise of a single reviewer.
+
+Conclusion at this point: rewording the first-pass prompt is not the lever.
+The same reading errors survive all three prompts (a question written as an
+answer, "not sure" written as "denies", a patient report written as an
+examination finding), and omissions are the largest group of errors.
+
+
+WHO DID WHAT
+
+The project author chose the task, data, models and settings, wrote the
+original pipeline, and ran the ten-visit experiment in section 3. From section
+4 on, prompts, runner and analysis were written by an AI assistant (Claude) at
+the author's direction, and the blind reviewers were Claude agents. The item
+scores in section 3 are model-assisted judgments. None of the scores in this
+file come from a practising clinician.
