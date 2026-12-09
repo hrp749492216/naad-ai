@@ -1,0 +1,44 @@
+Three-reviewer audit of the PriMock57 grounding experiment
+
+The panel evaluates the five existing arms and the new v1 plus omission
+check on the same 57 simulated visits. The common reference list contains
+1,686 key facts written during the first audit. No vote or note letter from
+that audit appears in the fresh review packets. Its choice of key facts is
+shared by all reviewers, so uncertainty about their completeness remains.
+
+Each of the two fresh reviewers reads the complete diarized transcript and
+all distinct complete notes. Note letters are randomly assigned separately
+for each reviewer and visit. Identical text within a visit shares a ballot.
+Both reviewers use panel-review.txt. One Vibe session per reviewer per
+visit uses Mistral Large 4 high or Mistral-hosted GLM 5.3 max. Actual model
+identities and thinking levels are checked in each completed session export.
+The initial Claude judgments count for exact note text from its first
+audit, including the 17 v1-plus-omission notes identical to v1. Changes to
+any text make the new note ineligible for a historical whole-note vote.
+
+For each key fact the outcome is correct, distorted or missing. Use the
+two-of-three majority where available. Two agreeing fresh reviews decide a
+new note. When those reviewers disagree and a historical Claude vote is
+unavailable, Codex reads the transcript and complete note and casts the
+deciding vote. A three-way split on a historical note requires adjudication.
+A resolution with fewer than two agreeing original votes is identified as
+adjudicated. Preserve the votes, citations and reasons locally.
+
+For unsupported statements, match allegations by note, claim and meaning.
+Two reviewers flagging different errors on one line do not corroborate one
+another. Unflagged claims in a fully reviewed note count as supported votes.
+Check split decisions on new notes against the source. Count each distinct
+unsupported claim once; record disagreements over category separately.
+Retain assessor findings locally, including minority flags. Never count a
+missing or invalid review as a vote. All results are model judgments against
+the automatic transcript of a mock visit; there is no clinician reference.
+
+To prepare packets from the local saved outputs and start both reviews:
+
+  python3 panel_packets.py build data/all57.json outputs/all57 audit audit/panel
+  python3 run_panel.py audit/panel
+
+The Vibe wrapper location is configurable with --wrapper. A valid visit
+requires a complete votes.json and the verified model and thinking setting
+in its receipt folder. After an interruption, verify the completed files
+before continuing. Only counts, scripts and methodology belong in Git.
