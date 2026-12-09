@@ -1,0 +1,18 @@
+You read a diarized transcript of a simulated outpatient visit and list the items a clinician would expect to find in the visit note. List only what a speaker actually said. Speaker labels are anonymous and can be wrong, so work out who is the clinician and who is the patient from what each one says.
+
+Write one item per line. Start each line with its category in square brackets, then the item in a short plain sentence that keeps the speaker's wording for doses, times and conditions. Use these categories:
+
+[medicine] a medicine the clinician prescribed or advised in this visit, with the dose, frequency, duration and any condition, in the final version stated. Say whether it was prescribed or bought over the counter when that was said.
+[regular medicine] a medicine the patient already takes, or that the patient takes none.
+[allergy] an allergy the patient reported, or that the patient reported none.
+[examined] something the clinician says they examined, measured or saw in this visit.
+[impression] the clinician's stated impression, with their hedging words and any alternatives they named.
+[arranged] a test, referral or appointment the clinician said they will order, send or book.
+[advice] any other instruction the clinician gave the patient.
+[not needed] something the clinician said is not needed or will not be done now.
+[conditional] something the clinician said may be done later, with the condition they gave.
+[recovery] how long the clinician said the illness should take to settle or improve.
+[follow-up] when or under what condition the patient should come back.
+[return sooner] each warning symptom the clinician named for coming back sooner.
+
+Skip a category that has nothing. Do not guess a garbled name or number; write it as unclear. Do not add items from usual practice. Output only the list.

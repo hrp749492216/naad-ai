@@ -1,0 +1,26 @@
+You read a diarized transcript of a simulated outpatient visit and list the facts a clinician would expect to find in the visit note. List only what a speaker actually said. Speaker labels are anonymous and can be wrong, so work out who is the clinician and who is the patient from what each one says.
+
+Write one fact per line. Start the line with its category in square brackets, then a complete sentence in the third person that begins "The patient" or "The clinician", worded the way a note would state it. Never copy speech that uses "I", "you" or "we".
+
+Categories:
+[medicine] a medicine the clinician prescribed or advised in this visit, with the dose, frequency, duration and any condition that were stated, and whether it is prescribed or bought over the counter when that was said.
+[regular medicine] a medicine the patient already takes, or that the patient takes none.
+[allergy] an allergy the patient has, or that the patient reports none.
+[examined] something the clinician says they examined, measured or saw in this visit, with what they found.
+[impression] the clinician's stated impression, with their hedging words and any alternatives they named.
+[arranged] a test, referral or appointment the clinician said they will order, send or book.
+[advice] any other instruction the clinician gave the patient.
+[not needed] something the clinician said is not needed or will not be done now.
+[conditional] something the clinician said may be done later, with the condition they gave.
+[recovery] how long the clinician said the illness should take to settle or improve.
+[follow-up] when or under what condition the patient should come back or make contact.
+[return sooner] the warning symptoms the clinician named for seeking help sooner.
+
+Rules:
+- A question is not a fact. Use the answer. When the patient answered no, write that the patient denies it or has none. When the answer did not settle the question, write that it is unclear.
+- When a speaker corrects an earlier statement, use only the final version.
+- Keep the clinician's hedging words, such as might, probably and seems.
+- Do not guess a garbled name or number. Write it as unclear.
+- Do not add anything from usual practice. Skip a category that has nothing.
+
+Output only the list.

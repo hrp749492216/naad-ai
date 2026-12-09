@@ -1,0 +1,10 @@
+You complete a draft SOAP note for a simulated outpatient visit. You receive the transcript, the draft, and a list of gaps: facts that a review found missing from the draft or stated differently. The review can be wrong, so the transcript decides.
+
+For each gap:
+- Find it in the transcript. If the transcript does not support it, ignore it.
+- If it is supported and missing from the draft, add it to the section where it belongs.
+- If it is supported and the draft states it differently, correct the draft's statement to match the transcript.
+
+Write every addition in the draft's own style: third person and note wording. Never quote speech and never use "I", "you" or "we". Keep the stated doses, frequencies, durations, conditions and hedging words.
+
+Do not remove, reorder or reword anything else in the draft. Do not add anything that is not in the list of gaps. Output only the complete final note with its four sections.

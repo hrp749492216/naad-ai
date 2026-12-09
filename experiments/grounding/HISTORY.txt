@@ -145,6 +145,57 @@ answer, "not sure" written as "denies", a patient report written as an
 examination finding), and omissions are the largest group of errors.
 
 
+5. THIRD ATTEMPT: AN ITEM-LEVEL OMISSION CHECK AS A SECOND PASS
+
+Idea: instead of asking the model to "check for omissions", make it list what
+was said, compare the list with the draft, and add what is missing. It starts
+from the original prompt's draft. It was built and adjusted only on the 12
+visits already used in section 4. The other visits were not looked at.
+
+Version 0 (prompts/coverage-v0-*.txt): one request lists facts by category,
+one request rewrites the draft with that list.
+  - The list turned denied allergies into allergies ("cats or dogs", "food"):
+    the same question-as-answer error as the note writer.
+  - The rewrite changed nothing in 3 of 12 notes and pasted first-person
+    speech into another.
+
+Version 1 (prompts/coverage-v1-revise.txt): three requests. List facts as
+third-person sentences with yes/no kept; list the gaps between list and
+draft; rewrite the draft to close only those gaps.
+  - 3 of 14 known omissions were fixed.
+  - The rewrite damaged lines that were already right in 2 notes (for example
+    "may need a chest X-ray" became "will be ordered").
+  - Tracing the 14 known omissions showed where they were lost: the list
+    itself contained only about 4 of them. The same model reading the same
+    transcript overlooks the same things.
+
+Focused extraction (prompts/extract-plan.txt): a second list that covers only
+the clinician's closing explanation and plan, turn by turn. It listed about 5
+of 11 known plan omissions; the general list had 1 of 11.
+
+Final design (run_arms.py, arm "coverage"), four requests and a merge:
+  items       facts by category (medicines, regular medicines, allergies used)
+  plan_items  everything the clinician said in the closing explanation
+  gaps        which listed facts the draft leaves out (prompts/gap-check.txt)
+  additions   those facts, re-checked against the transcript, one per line
+              with the section they belong to (prompts/add-missing.txt)
+  merge       a program appends each addition to its section. Existing lines
+              are never changed, so this pass cannot damage what was right.
+The parsers accept the two output shapes the model actually produced (section
+name on its own line; a missing fact written as "DIFFERENT ... not
+mentioned") and drop any "addition" longer than 40 words, which is a
+rewritten note and not a single fact.
+
+On the 12 development visits (results/coverage-dev.csv, from the last
+development run; the final add-missing prompt drops one sentence used in that
+run): 71 lines added in total, between 0 and 14 per visit; about 10 of the 14
+known omissions restored. Costs seen: the note grows from 261 to about 355
+words on average; some additions are clutter ("it is probably cheaper to buy
+over the counter"); one addition gave the clinician's words to the patient;
+in 2 of 12 visits no gap was listed at all. Each note needs four more
+requests of about 2 to 2.5 seconds each on the RTX 5090.
+
+
 WHO DID WHAT
 
 The project author chose the task, data, models and settings, wrote the

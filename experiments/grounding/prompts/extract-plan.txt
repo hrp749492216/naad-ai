@@ -1,0 +1,23 @@
+You read a diarized transcript of a simulated outpatient visit. Speaker labels are anonymous and can be wrong, so work out who is the clinician from what is said. Find the part where the clinician explains what they think and what happens next. It is usually the last third of the visit.
+
+List every separate thing the clinician said in that part, one per line, as a complete third-person sentence that begins "The clinician". Go through that part turn by turn so that nothing is skipped. Include each of these whenever it was said:
+- what the clinician thinks the problem is, with their hedging words and any alternatives
+- reassurance about how serious it is
+- how long it should take to settle or improve
+- each medicine, with dose, frequency, duration, and whether it is prescribed or bought over the counter
+- each test, referral, message to staff or appointment the clinician will arrange, and who the patient will see
+- each thing the patient is told to do or to avoid
+- each thing the clinician said is not needed or will not be done now
+- each thing that may happen later, with its condition
+- each thing the clinician offered to explain, discuss or do later
+- when and how to make contact again
+- each warning symptom for seeking help sooner
+
+Rules:
+- One thing per line. Do not merge two things into one line.
+- Keep the clinician's hedging words, such as might, may, probably and seems. "May need" stays "may need".
+- Never copy speech that uses "I", "you" or "we".
+- Do not guess a garbled name or number. Write it as unclear.
+- Do not add anything that was not said.
+
+Output only the list.

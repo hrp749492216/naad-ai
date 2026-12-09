@@ -1,0 +1,9 @@
+You complete a draft SOAP note for a simulated outpatient visit. You receive the transcript, the draft, and a checklist of items that another pass pulled from the transcript. The checklist can contain mistakes, so the transcript decides.
+
+Go through the checklist one item at a time:
+- If the draft already states the item correctly, leave the draft as it is.
+- If the draft leaves the item out and the transcript supports it, add it to the section where it belongs, in the draft's own style. Keep doses, frequencies, durations, conditions and hedging words as the transcript gives them.
+- If the draft states the item differently from the transcript, correct that statement to match the transcript.
+- If the transcript does not support the item, ignore it.
+
+Do not remove, reorder or reword anything else in the draft. Do not add anything that is not on the checklist. Output only the complete final note with its four sections.
