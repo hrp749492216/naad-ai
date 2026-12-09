@@ -24,7 +24,7 @@ deciding vote. A three-way split on a historical note requires adjudication.
 A resolution with fewer than two agreeing original votes is identified as
 adjudicated. Preserve the votes, citations and reasons locally.
 
-For unsupported statements, match allegations by note, claim and meaning.
+For unsupported statements, match allegations by note line, claim and meaning.
 Two reviewers flagging different errors on one line do not corroborate one
 another. Unflagged claims in a fully reviewed note count as supported votes.
 Check split decisions on new notes against the source. Count each distinct
@@ -65,3 +65,10 @@ transcript. The adjudication instructions are in panel-adjudication.txt.
 A single reviewer flag may explicitly name two separate claims; each can
 be matched to a second reviewer's flag using disjoint exact quote spans.
 The scorer checks that every flag and every split fragment is accounted for.
+
+Generate paired differences and visit-bootstrap intervals from the final
+table with the following command. The comparison includes the earlier
+clean35 subset for continuity. The study team had seen aggregate results
+on those visits before choosing this new combination.
+
+  python3 summarize_panel.py results/all57-panel-audit.csv
