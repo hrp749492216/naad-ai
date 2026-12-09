@@ -90,3 +90,13 @@ the model's hidden reasoning from saved ballots. The API dispatcher reserves
 an upper cost bound before every request, including concurrent calls, and
 retains the full reserve for uncertain transport failures. The private ledger
 tracks usage and retries against the authorized ceiling.
+
+
+The first direct requests used explicit output limits. Following the
+project author's instruction, subsequent API requests omit max_tokens.
+Each call retains its model, thinking setting, finish reason and usage.
+Incomplete responses contribute to cost only. The 101 API assignments
+were divided across two session credentials, 51 and 50 ballots. Database
+assignments keep each visit/model pair on one credential. Parallel calls
+are subject to the provider's measured per-model rate limits and the
+provider-enforced spending limit. Credentials are never published.
