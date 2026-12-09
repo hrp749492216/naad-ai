@@ -25,6 +25,10 @@ Omission check (four requests, then a merge without the model)
               transcript, as "SECTION: sentence" lines
   coverage    the original draft with each addition appended to its section.
               Existing lines are never changed. No gaps means no change.
+  v1_gaps, v1_additions, v1_coverage
+              Same three steps starting from the saved v1 draft. Reuse items
+              and plan_items, which depend only on the transcript. Request
+              these arms explicitly with --arms.
 
 Every request uses the model digest and decoding options in
 reference/note-settings.json. Finished outputs are reused, never overwritten.
@@ -42,6 +46,7 @@ HERE = Path(__file__).resolve().parent
 PROMPTS = HERE / "prompts"
 BASE = "http://127.0.0.1:11434"
 ARMS = ("original", "v1", "v2", "selfcheck", "items", "plan_items", "gaps", "additions", "coverage")
+V1_OMISSION_ARMS = ("v1_gaps", "v1_additions", "v1_coverage")
 SECTIONS = ("subjective", "objective", "assessment", "plan")
 HEADING = re.compile(r"^[\W_]*(subjective|objective|assessment|plan)[\W_]*$", re.I)
 ADDITION = re.compile(r"^[\W_]*(subjective|objective|assessment|plan)[\W_]*:\s*(.+)$", re.I)
@@ -138,20 +143,22 @@ def request_for(arm, case, settings, out):
                   "items": prompt("extract-items.txt"), "plan_items": prompt("extract-plan.txt")}
     if arm in first_pass:
         return first_pass[arm], transcript
-    draft = saved(out, "original", visit)
-    if arm == "selfcheck":
+    prefix = "v1_" if arm in V1_OMISSION_ARMS else ""
+    step = arm[len(prefix):]
+    draft = saved(out, "v1" if prefix else "original", visit)
+    if step == "selfcheck":
         return prompt("selfcheck-revise.txt"), transcript + "\n\nDraft to verify:\n" + draft
-    if arm == "gaps":
+    if step == "gaps":
         return prompt("gap-check.txt"), (
             "Draft note:\n" + draft + "\n\nChecklist from the transcript:\n" + checklist(out, visit))
-    if arm == "additions":
-        missing = missing_lines(saved(out, "gaps", visit))
+    if step == "additions":
+        missing = missing_lines(saved(out, prefix + "gaps", visit))
         if not missing:
             return None, "NONE"
         return prompt("add-missing.txt"), (
             transcript + "\n\nDraft note:\n" + draft + "\n\nFacts the review found missing:\n" + "\n".join(missing))
-    if arm == "coverage":
-        return None, merge(draft, saved(out, "additions", visit))
+    if step == "coverage":
+        return None, merge(draft, saved(out, prefix + "additions", visit))
     raise ValueError(arm)
 
 
@@ -168,9 +175,14 @@ def main():
     wanted = set(filter(None, args.visits.split(",")))
     if wanted:
         cases = [c for c in cases if c["visit"] in wanted]
-    arms = [a for a in ARMS if a in args.arms.split(",")]
+    available = ARMS + V1_OMISSION_ARMS
+    requested = set(args.arms.split(","))
+    if requested.difference(available):
+        parser.error("unknown arms: " + ", ".join(sorted(requested.difference(available))))
+    arms = [a for a in available if a in requested]
     models = requests.get(BASE + "/api/tags", timeout=10).json()["models"]
-    assert any(m["digest"] == settings["digest"] for m in models), "model digest not served"
+    assert any(m["name"] == settings["model"] and m["digest"] == settings["digest"]
+               for m in models), "requested model tag does not match the pinned digest"
     limit = settings["options"]["num_ctx"] - settings["options"]["num_predict"]
     for arm in arms:
         for case in cases:

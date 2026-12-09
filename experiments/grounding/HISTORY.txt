@@ -328,6 +328,31 @@ None of these versions makes the draft safe to sign unread. A clinician still
 has to check every note against what was said.
 
 
+9. V1 WITH THE ITEM-LEVEL OMISSION CHECK
+
+On December 8, 2026, we ran the same omission check starting from the saved
+v1 draft of each of the 57 visits. The transcript, two transcript-only
+checklists, prompts, decoding settings, and model digest were held fixed.
+The new steps use separate output folders. Reproduce the added steps on the
+RTX workstation after generating v1, items, and plan_items:
+
+  python3 run_arms.py data/all57.json outputs-57 \
+    --arms v1_gaps,v1_additions,v1_coverage
+
+All 57 gap checks and 41 addition requests ran on one RTX 5090. Sixteen
+visits required no addition request. Recorded request times totalled 148.79
+seconds, including a one-visit test run. This excludes generation of the
+already saved v1 drafts and the two transcript-only checklists. Two gap
+checks reached the 720-token limit. Their partial checklists were retained
+under the original decoding settings; the tail may omit candidate facts.
+
+The merge added 173 lines in 40 visits. The other 17 notes were identical to
+their v1 drafts. Mean length rose from 235.5 to 280.2 words. Input digests,
+request hashes, note hashes and every merge were verified. All original
+lines remain in order. Generation counts alone cannot score the additions.
+See results/v1-omission-generation.csv for the per-visit counts.
+
+
 WHO DID WHAT
 
 The project author chose the task, data, models and settings, wrote the
@@ -336,3 +361,5 @@ original pipeline, and ran the ten-visit experiment in section 3. From section
 the author's direction, and the blind reviewers were Claude agents. The item
 scores in section 3 are model-assisted judgments. None of the scores in this
 file come from a practising clinician.
+
+Codex ran and verified the v1 omission-check experiment in section 9.
