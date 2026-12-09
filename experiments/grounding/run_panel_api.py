@@ -17,7 +17,7 @@ from pathlib import Path
 
 import requests
 
-from panel_packets import read, validate
+from panel_packets import ERRORS, read, validate
 from run_arms import sha
 from run_panel import MODELS
 
@@ -68,6 +68,19 @@ class BudgetLimit(RuntimeError):
     pass
 
 
+def response_format(packet):
+    def obj(properties):
+        return {"type":"object","properties":properties,"required":list(properties),"additionalProperties":False}
+    text={"type":"string"}
+    error=obj({"line":{"type":"integer"},"category":{"type":"string","enum":list(ERRORS)},
+               "quote":text,"source":text,"reason":text})
+    ids={"type":"array","items":{"type":"integer"}}
+    note=obj({"C":ids,"D":ids,"M":ids,"errors":{"type":"array","items":error}})
+    schema=obj({"visit":{"type":"string","enum":[packet["visit"]]},
+                "notes":obj({letter:note for letter in packet["notes"]})})
+    return {"type":"json_schema","json_schema":{"name":"visit_ballot","strict":True,"schema":schema}}
+
+
 def rate_delay(response, attempt):
     try:
         return min(60, max(3, float(response.headers.get("Retry-After",""))))
@@ -87,20 +100,25 @@ def review(root, reviewer, visit, token, budget):
     packet_text=(folder/"packet.json").read_text()
     rubric=(folder/"rubric.txt").read_text()
     instruction=(rubric+"\nReturn the votes.json object directly in this response. "
-                 "The complete packet is supplied in the user message. Use only this source.")
+                 "The complete packet is supplied in the user message. Use only this source. "
+                 "Check shared text once, then verify the differences in each complete note. "
+                 "Only flagged claims need a written explanation.")
     model,effort=MODELS[reviewer]; rates=RATES[reviewer]
+    packet=json.loads(packet_text)
+    structure=response_format(packet)
+    note_count=len(packet["notes"])
+    initial_limit=8192 + note_count*(10500 if reviewer=="glm" else 6000)
     quality_attempts=transient=0; correction=""
     while quality_attempts<4 and transient<10:
         system=instruction+correction
-        ceilings = (32768, 49152, 49152, 49152) if reviewer == "glm" else (16384, 24576, 32768, 32768)
-        max_out=ceilings[quality_attempts]
+        max_out=min(initial_limit + quality_attempts*8192, 98304)
         # UTF-8 byte lengths bound the byte-fallback tokenizer. Add 1024 tokens
         # for the role/message framing. max_tokens covers reasoning and output.
-        max_in=len(system.encode())+len(packet_text.encode())+1024
+        max_in=len(system.encode())+len(packet_text.encode())+len(json.dumps(structure).encode())+1024
         maximum=max_in*rates[0]+max_out*rates[1]
         num=budget.reserve(reviewer,visit,maximum)
         if num is None: raise BudgetLimit(f"budget guard at {reviewer}/{visit}")
-        req={"model":model,"reasoning_effort":effort,"response_format":{"type":"json_object"},
+        req={"model":model,"reasoning_effort":effort,"response_format":structure,
              "max_tokens":max_out,"messages":[{"role":"system","content":system},{"role":"user","content":packet_text}]}
         try:
             response=requests.post(BASE,headers={"Authorization":"Bearer "+token},
@@ -158,7 +176,7 @@ def main():
     args=p.parse_args();root=args.root.resolve()
     assert args.workers>=1 and args.cap_dollars>0
     lock=(root/"api-dispatch.lock").open("a")
-    fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+    fcntl.flock(lock,fcntl.LOCK_EX)
     credential=read(args.credential);assert credential["provider"]=="Mistral AI"
     routes=read(root/"routing.json");budget=Budget(root/"api-cost.sqlite",args.cap_dollars*BILLION)
     visits=sorted(set().union(*(set(v) for v in routes.values())))
