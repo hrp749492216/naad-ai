@@ -196,6 +196,37 @@ in 2 of 12 visits no gap was listed at all. Each note needs four more
 requests of about 2 to 2.5 seconds each on the RTX 5090.
 
 
+6. THE 57-VISIT TEST: GENERATION
+
+All 57 visits were run on the RTX 5090 with run_arms.py. One receipt per
+request (input hash, prompt hash, request hash, note hash, stop reason, token
+counts, time) is in results/all57-generation.csv. The notes themselves stay
+local.
+
+Arms that produce a note:
+  original    original prompt, one request
+  v1          prompt v1, one request
+  v2          prompt v2 final, one request
+  selfcheck   original draft, then the self-check rewrite (two requests)
+  coverage    original draft, then the omission check (five requests)
+
+Checks on the run:
+  - The original arm reproduced the historical draft byte for byte in 57 of
+    57 visits, so the runner matches the benchmark pipeline.
+  - Every note ended with a normal stop. Longest note 577 of 720 tokens.
+    Largest request 6,190 of 16,384 tokens.
+  - One intermediate list (plan_items, day4_consultation08) hit the 720-token
+    limit and lost its tail. It is a checklist, not a note, and was used as
+    it was.
+  - The self-check returned the original draft unchanged in 31 of 57 visits.
+  - The omission check added nothing in 12 of 57 visits and 237 lines in the
+    other 45 (median 3 per visit, most 17). No original line was changed.
+  - Mean note length in words: original 263, v1 236, v2 260, self-check 262,
+    coverage 323.
+  - Model time on the GPU for 57 visits: about 2 to 2.3 minutes per first-pass arm,
+    and about 6 minutes more for the four omission-check requests.
+
+
 WHO DID WHAT
 
 The project author chose the task, data, models and settings, wrote the
