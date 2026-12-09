@@ -9,9 +9,9 @@ shared by all reviewers, so uncertainty about their completeness remains.
 Each of the two fresh reviewers reads the complete diarized transcript and
 all distinct complete notes. Note letters are randomly assigned separately
 for each reviewer and visit. Identical text within a visit shares a ballot.
-Both reviewers use panel-review.txt. One Vibe session per reviewer per
-visit uses Mistral Large 4 high or Mistral-hosted GLM 5.3 max. Actual model
-identities and thinking levels are checked in each completed session export.
+Both reviewers use panel-review.txt. Each reviewer uses Mistral Large 4 high or Mistral-hosted GLM 5.3 max.
+For Vibe sessions, model identity and thinking level are checked in the
+completed session export. See the direct API continuation below.
 The initial Claude judgments count for exact note text from its first
 audit, including the 17 v1-plus-omission notes identical to v1. Changes to
 any text make the new note ineligible for a historical whole-note vote.
@@ -72,3 +72,21 @@ clean35 subset for continuity. The study team had seen aggregate results
 on those visits before choosing this new combination.
 
   python3 summarize_panel.py results/all57-panel-audit.csv
+
+Direct API continuation
+
+After ten Vibe ballots had been verified and three more were in flight, the
+remaining 101 unstarted ballots (50 Mistral, 51 GLM) were reserved for the
+Mistral API. The same two model IDs, thinking settings, frozen fact lists,
+numbered transcripts, note letters and scoring instructions apply on both
+routes. The API gets the complete packet in one request and returns JSON.
+A Vibe agent can read the packet in steps and write its ballot with tools.
+This difference in how the models receive the task may influence results.
+
+A vote requires a validated ballot and model receipt. Keep the actual route
+for every visit. Read the JSON string directly for simple API text replies,
+or combine only the visible text blocks in a multipart response. Exclude
+the model's hidden reasoning from saved ballots. The API dispatcher reserves
+an upper cost bound before every request, including concurrent calls, and
+retains the full reserve for uncertain transport failures. The private ledger
+tracks usage and retries against the authorized ceiling.

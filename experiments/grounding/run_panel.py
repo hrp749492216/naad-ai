@@ -41,6 +41,15 @@ def review(root, name, visit, wrapper):
         result = subprocess.run(cmd, stdout=f, stderr=subprocess.STDOUT)
     if result.returncode:
         raise RuntimeError(f"{name}/{visit}: wrapper exit {result.returncode}; see {receipt}/runner.log")
+    accept_vibe(root, name, visit)
+
+
+def accept_vibe(root, name, visit):
+    """Accept a completed wrapper session without sending another model request."""
+    folder = root / name / visit
+    receipt = root / "receipts" / name / visit
+    mark = receipt / "verified.json"
+    assert "PASS after" in (receipt / "runner.log").read_text(), "Vibe wrapper has no successful check"
     validate(folder)
     exports = sorted(receipt.glob("r*.export/export.json"))
     assert exports, f"{name}/{visit}: missing Vibe export"
@@ -54,7 +63,7 @@ def review(root, name, visit, wrapper):
         model = c["models"].get(resolved) or c["models"][tag]
         assert (resolved, model["thinking"]) == MODELS[name], (tag, resolved, model["thinking"])
         sessions.append({k: e.get(k) for k in ("session_id", "vibe_version", "outcome", "usage", "cost_usd")})
-    mark.write_text(json.dumps({"model": resolved, "thinking": model["thinking"], "sessions": sessions,
+    mark.write_text(json.dumps({"transport": "Vibe", "model": resolved, "thinking": model["thinking"], "sessions": sessions,
                                 "packet_sha": sha((folder/"packet.json").read_text()),
                                 "votes_sha": sha((folder/"votes.json").read_text())}, indent=1))
     print(f"verified {name} {visit}", flush=True)
