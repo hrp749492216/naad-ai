@@ -143,6 +143,8 @@ Conclusion at this point: rewording the first-pass prompt is not the lever.
 The same reading errors survive all three prompts (a question written as an
 answer, "not sure" written as "denies", a patient report written as an
 examination finding), and omissions are the largest group of errors.
+(Section 7, with 57 visits, corrects the first half of this: rewording does
+not change omissions, but it does reduce unsupported statements.)
 
 
 5. THIRD ATTEMPT: AN ITEM-LEVEL OMISSION CHECK AS A SECOND PASS
@@ -225,6 +227,105 @@ Checks on the run:
     coverage 323.
   - Model time on the GPU for 57 visits: about 2 to 2.3 minutes per first-pass arm,
     and about 6 minutes more for the four omission-check requests.
+
+
+7. THE 57-VISIT TEST: BLIND AUDIT
+
+Method: the blind audit of section 4, one reviewer per visit, 57 reviewers.
+Each reviewer saw the transcript and the visit's notes under shuffled
+letters (identical notes shared a letter), wrote the key-fact list first, and
+then judged every note against it (audit-instructions.txt). The reviewers
+listed 1,686 key facts, 504 of them about the plan (medicines, tests,
+recovery time, follow-up, warning symptoms). Per-visit counts are in
+results/all57-audit.csv and the printed summary in
+results/all57-audit-summary.txt. The reviewers' text stays local.
+
+All 57 visits:
+
+  arm         key facts correct    plan facts     unsupported   words
+                                   correct        statements
+  original    1302/1686 = 77.2%    80.0%          107           263
+  v1          1292/1686 = 76.6%    80.6%           65           236
+  v2          1311/1686 = 77.8%    73.6%           62           260
+  selfcheck   1308/1686 = 77.6%    80.2%          105           262
+  coverage    1377/1686 = 81.7%    89.1%          129           323
+
+  unsupported by kind (fabricated / overstated / misattributed / wrong):
+  original 35/34/22/16, v1 11/31/2/21, v2 7/36/3/16, selfcheck 35/34/22/14,
+  coverage 48/38/25/18.
+
+Each arm against the original note of the same visit (95% interval from
+resampling visits):
+
+  arm         key facts, points          unsupported per note
+  v1          -0.59 (-2.49 to +1.38)     -0.74 (-1.09 to -0.40)
+  v2          +0.53 (-1.94 to +3.16)     -0.79 (-1.26 to -0.32)
+  selfcheck   +0.36 (+0.12 to +0.65)     -0.04 (-0.09 to  0.00)
+  coverage    +4.45 (+3.44 to +5.49)     +0.39 (+0.23 to +0.56)
+
+The 35 visits never used to write or adjust anything (the fair subset):
+key facts correct original 76.7%, v1 75.7%, v2 76.2%, selfcheck 77.0%,
+coverage 80.7%; unsupported statements 63, 41, 50, 63, 74. The coverage gain
+there is +4.03 points (+2.68 to +5.43).
+
+What this shows:
+  - Rewording the first-pass prompt does not change how many key facts the
+    note keeps. This agrees with section 4.
+  - Rewording does cut unsupported statements, by about 40 percent. This
+    corrects the conclusion of section 4, which rested on eight visits. The
+    drop is in fabricated and misattributed statements. The reviewers' text
+    shows why: with the original prompt the model fills the Objective section
+    in visits where nothing was examined ("Patient is alert and oriented",
+    a patient's description of a rash written as a skin finding) and works
+    out an age nobody said. v1 and v2 both forbid this.
+  - v2 loses plan facts (80.0% to 73.6%); v1 does not, and v1 writes the
+    shortest note. Of the two rewrites v1 is the better one here.
+  - The self-check does almost nothing. It returned the same note in 31
+    visits and changed the counts by a handful.
+  - The omission check is the only step that raises kept facts: +4.5 points
+    overall, +9 points on plan facts, better in 39 visits, the same in 18,
+    worse in none. Missing facts fell from 318 to 242. Distorted facts did
+    not change (66 and 67).
+  - Its cost: notes are 23 percent longer, and 22 of the 237 appended lines
+    (9.3%) were flagged as unsupported, 13 of them fabricated. That is about
+    one more unsupported statement in every two or three notes.
+  - Even with the omission check, about 18 percent of key facts are still
+    missing or distorted.
+
+Limits: the reviewers are LLM agents, one per visit, with no second rater and
+no clinician. Each reviewer wrote its own key-fact list. A reviewer can see
+when one note is another note plus extra lines, so it is not fully blind to
+the omission check; it gave the unchanged lines the same marks in both notes
+in every visit, which is agreement with itself and not an independent second
+reading. The visits are simulated UK primary-care consultations, one
+transcription pipeline, one note model.
+
+
+8. WHERE THIS LEAVES US
+
+Start: the original prompt. About 77 percent of key facts kept, and roughly
+two unsupported statements per note.
+
+What worked:
+  - A stricter first-pass prompt (v1) removes about 40 percent of the
+    unsupported statements at no cost in kept facts and with a shorter note.
+  - The item-level omission check restores plan details that every prompt
+    leaves out, at the price of a longer note and some new unsupported lines.
+
+What did not work: asking the model to check its own draft, and the two
+decision models as reviewers (section 3). They look at what the draft says
+and cannot see what it leaves out.
+
+Final version tested end to end: original prompt, then the omission check
+(run_arms.py, arm "coverage"): four extra requests per note, about six
+minutes of GPU time for all 57 visits on one RTX 5090.
+
+Not yet tested: prompt v1 followed by the omission check. The two gains come
+from different places, so the combination is the obvious next experiment.
+Nothing here says the gains add up.
+
+None of these versions makes the draft safe to sign unread. A clinician still
+has to check every note against what was said.
 
 
 WHO DID WHAT
