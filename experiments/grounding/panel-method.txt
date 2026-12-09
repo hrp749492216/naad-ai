@@ -58,3 +58,10 @@ To prepare a private queue of ties and claims needing alignment:
 After documenting the decisions for each visit, run the same command
 without --partial. It writes the count table only when every visit has
 two verified fresh reviews and all outstanding items have been resolved.
+
+The Codex adjudicator receives only unresolved facts, candidate errors that
+need matching or a vote, the complete corresponding notes and the source
+transcript. The adjudication instructions are in panel-adjudication.txt.
+A single reviewer flag may explicitly name two separate claims; each can
+be matched to a second reviewer's flag using disjoint exact quote spans.
+The scorer checks that every flag and every split fragment is accounted for.

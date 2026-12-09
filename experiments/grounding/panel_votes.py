@@ -97,6 +97,15 @@ def case_votes(root, old_root, visit, lookup):
                 continue
             answer = choices[key]; used_choices.add(key)
             report_map = {e["id"]:e for e in reports}
+            # One reviewer can explicitly flag two propositions in one quote.
+            for report_id, fragments in answer.get("split", {}).items():
+                report = report_map.pop(report_id)
+                assert len(fragments) > 1 and all(fragments)
+                cursor = 0
+                for index, fragment in enumerate(fragments, 1):
+                    start = report["quote"].index(fragment, cursor)
+                    cursor = start + len(fragment)
+                    report_map[f"{report_id}/{index}"] = dict(report, quote=fragment)
             ids = []
             for group in answer["groups"]:
                 ids.extend(group["ids"])
