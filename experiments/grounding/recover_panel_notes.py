@@ -50,6 +50,14 @@ def verified_part(packet, letter, candidate):
     return note
 
 
+def decode_note(packet, letter, answer):
+    data=json.loads(answer)
+    ids={str(f["id"]) for f in packet["facts"]}
+    assert set(data["fact_votes"])==ids,"fact IDs missing or extra"
+    candidate={"errors":data["errors"],**{k:[int(i) for i,x in data["fact_votes"].items() if x==k] for k in "CDM"}}
+    return verified_part(packet,letter,candidate)
+
+
 def obtain_one(folder, packet, letter, reviewer, token, budget, receipt):
     model,effort=MODELS[reviewer];rates=RATES[reviewer]
     def obj(props):
@@ -61,7 +69,7 @@ def obtain_one(folder, packet, letter, reviewer, token, budget, receipt):
     system=(folder/"rubric.txt").read_text()+"\nReview ONLY the one complete note supplied. Return fact_votes as a dictionary keyed by the supplied fact IDs; the value is C, D, or M. Return the errors array for this note. The response schema replaces the earlier output-format example. Judge the entire note and the full transcript."
     message=json.dumps(alone(packet,letter),ensure_ascii=False)
     fix=""
-    for attempt in range(4):
+    for attempt in range(8):
         num=budget.reserve(reviewer,packet["visit"],1048576*max(rates))
         if num is None:raise RuntimeError("current key budget reached")
         payload={"model":model,"reasoning_effort":effort,"response_format":{"type":"json_schema","json_schema":{"name":"one_note","strict":True,"schema":schema}},
@@ -86,10 +94,10 @@ def obtain_one(folder, packet, letter, reviewer, token, budget, receipt):
               "finish":choice["finish_reason"],"answer":out,"usage":u})
         try:
             assert choice["finish_reason"]=="stop","incomplete provider response"
-            data=json.loads(out)
-            ids={str(f["id"]) for f in packet["facts"]};assert set(data["fact_votes"])==ids,"fact IDs missing or extra"
-            candidate={"errors":data["errors"],**{k:[int(i) for i,x in data["fact_votes"].items() if x==k] for k in "CDM"}}
-            return verified_part(packet,letter,candidate),f"note-{letter}-{num}.json"
+            note=decode_note(packet,letter,out)
+            source=f"note-{letter}-{num}.json"
+            write(receipt/f"accepted-note-{letter}.json",dict(letter=letter,note=note,source=source))
+            return note,source
         except (ValueError,TypeError,AssertionError,KeyError) as exc:
             fix="\nCorrect the following specific validation failure in the last response: "+str(exc)[:250]
     raise RuntimeError(f"single-note retry allowance reached for {reviewer}/{packet['visit']}/{letter}")
@@ -111,6 +119,12 @@ def recover(root, reviewer, visit, token, budget):
             try:note=verified_part(packet,l,ballot["notes"].get(l))
             except (ValueError,TypeError,AssertionError,KeyError):continue
             notes[l]=note;sources[l]=path.name
+    for path in sorted(receipt.glob("note-*-*.json"),key=lambda p:int(p.stem.split("-")[-1])):
+        d=read(path);l=path.name.split("-")[1]
+        if l in notes or (d.get("model"),d.get("thinking"),d.get("finish"))!=(model,effort,"stop"):continue
+        try:note=decode_note(packet,l,d["answer"])
+        except (ValueError,TypeError,AssertionError,KeyError):continue
+        notes[l]=note;sources[l]=path.name
     # Preserve accepted single-note responses across interrupted repairs.
     for path in sorted(receipt.glob("accepted-note-*.json")):
         d=read(path);l=d["letter"];notes[l]=verified_part(packet,l,d["note"]);sources[l]=d["source"]
