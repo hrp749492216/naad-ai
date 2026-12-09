@@ -2,6 +2,7 @@
 import argparse
 import json
 import random
+import re
 from pathlib import Path
 
 from aggregate_audit import ARMS, ERRORS
@@ -70,6 +71,9 @@ def validate(folder):
             line = packet["notes"][letter].get(str(err["line"]), "")
             assert err["quote"].strip() and err["quote"] in line, f"{letter}, line {err['line']}: quote must exactly match text in that line"
             assert err["category"] in ERRORS and str(err["source"]).strip() and err["reason"].strip()
+            citations = re.findall(r"\d+", str(err["source"]))
+            assert citations and all(str(int(i)) in packet["transcript"] for i in citations), (
+                f"{letter}, line {err['line']}: cite transcript line numbers in range")
     return ballot
 
 

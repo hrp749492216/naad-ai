@@ -42,3 +42,19 @@ The Vibe wrapper location is configurable with --wrapper. A valid visit
 requires a complete votes.json and the verified model and thinking setting
 in its receipt folder. After an interruption, verify the completed files
 before continuing. Only counts, scripts and methodology belong in Git.
+
+Each model reviews 282 distinct complete note texts and casts 8,371
+fact-level votes. Across arms, identical texts inherit the same votes only
+within that visit. For a local run without the delegation wrapper, a fresh
+Vibe session can use the files in each packet directory. Pin the Vibe
+catalog model to mistral-large-4-0 with --thinking high, or zai-glm-5-3
+with --thinking max. Retain each Vibe export alongside its votes.json and
+validate the output with panel_packets.py validate.
+
+To prepare a private queue of ties and claims needing alignment:
+
+  python3 panel_votes.py audit/panel audit results --partial
+
+After documenting the decisions for each visit, run the same command
+without --partial. It writes the count table only when every visit has
+two verified fresh reviews and all outstanding items have been resolved.

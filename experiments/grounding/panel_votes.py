@@ -8,12 +8,12 @@ a transcript citation, rationale and final label (facts) or claim groups (lines)
 import argparse
 import csv
 import json
-import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
 from aggregate_audit import ERRORS, PLAN_TYPES, subset
 from panel_packets import ALL_ARMS, read, validate
+from run_arms import sha as text_sha
 
 
 def squash(text):
@@ -140,6 +140,11 @@ def main():
     for visit,entry in sorted(lookup.items()):
         if not all((args.root/"receipts"/r/visit/"verified.json").is_file() for r in entry):
             continue
+        for reviewer in entry:
+            receipt = read(args.root/"receipts"/reviewer/visit/"verified.json")
+            for name in ("packet", "votes"):
+                content = (args.root/reviewer/visit/f"{name}.json").read_text()
+                assert receipt[name + "_sha"] == text_sha(content), f"{reviewer}/{visit}: changed {name}"
         pending, case_rows=case_votes(args.root,args.prior,visit,entry)
         reviewed+=1; outstanding+=len(pending)
         (queue/f"{visit}.json").write_text(json.dumps(pending,indent=1,ensure_ascii=False))

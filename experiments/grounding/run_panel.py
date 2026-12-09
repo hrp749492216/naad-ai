@@ -8,6 +8,7 @@ import sys
 from pathlib import Path
 
 from panel_packets import read, validate
+from run_arms import sha
 
 HERE = Path(__file__).resolve().parent
 MODELS = {"mistral": ("mistral-large-4-0", "high"), "glm": ("zai-glm-5-3", "max")}
@@ -26,6 +27,12 @@ def review(root, name, visit, wrapper):
     mark = receipt / "verified.json"
     if mark.exists():
         validate(folder)
+        captured = read(mark)
+        for stem in ("packet", "votes"):
+            stamp = sha((folder / f"{stem}.json").read_text())
+            assert captured.get(stem + "_sha", stamp) == stamp, f"changed {stem}: {folder}"
+            captured[stem + "_sha"] = stamp
+        mark.write_text(json.dumps(captured, indent=1))
         return
     check = shlex.join([sys.executable, str(HERE / "panel_packets.py"), "validate", "."])
     cmd = [sys.executable, str(wrapper), "-m", name, "-C", str(folder), "--mode", "edit",
@@ -47,7 +54,9 @@ def review(root, name, visit, wrapper):
         model = c["models"].get(resolved) or c["models"][tag]
         assert (resolved, model["thinking"]) == MODELS[name], (tag, resolved, model["thinking"])
         sessions.append({k: e.get(k) for k in ("session_id", "vibe_version", "outcome", "usage", "cost_usd")})
-    mark.write_text(json.dumps({"model": resolved, "thinking": model["thinking"], "sessions": sessions}, indent=1))
+    mark.write_text(json.dumps({"model": resolved, "thinking": model["thinking"], "sessions": sessions,
+                                "packet_sha": sha((folder/"packet.json").read_text()),
+                                "votes_sha": sha((folder/"votes.json").read_text())}, indent=1))
     print(f"verified {name} {visit}", flush=True)
 
 
