@@ -169,7 +169,9 @@ def main():
     args.results.mkdir(exist_ok=True)
     dest=args.results/"all57-panel-audit.csv"
     with dest.with_suffix(".tmp").open("w",newline="") as f:
-        w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+        writer = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
     dest.with_suffix(".tmp").replace(dest)
 
 

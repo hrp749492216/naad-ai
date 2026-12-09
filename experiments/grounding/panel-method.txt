@@ -111,3 +111,25 @@ requires review. For remaining notes, send that reviewer the complete
 transcript, the fixed fact list and one complete anonymous note per request.
 It returns one explicit status per fact ID and cites each unsupported claim.
 The accepted receipt lists the source response for each note.
+
+Two of the three in-flight Vibe sessions produced no ballot while the
+remaining API work progressed. At the author's request those two visits
+were moved to the API, one per credential. Their incomplete Vibe runs were
+archived and cast no vote. Final assignments are 103 API ballots (52 and
+51) and 11 Vibe ballots.
+
+Of the 103 direct API ballots, 94 were accepted as whole visits and nine
+were assembled from validated note reviews. Three individual notes across
+two visits required a further split. The same Mistral reviewer received
+sets of up to eight fixed fact IDs and a separate unsupported-claim request.
+Every call included the complete transcript and note. The outputs were
+joined by fact ID, then checked with the same ballot validator. The saved
+receipts identify each accepted part. The split review is implemented in
+review_note_parts.py. For this run the provider enforced a per-key spending
+limit. To reproduce that admission policy, use --provider-hard-stop.
+
+To reproduce the final aggregate counts from the saved private votes, run
+panel_votes.py without --partial and run summarize_panel.py as shown above.
+To count agreement across distinct note texts, run
+
+  python3 panel_agreement.py audit/panel

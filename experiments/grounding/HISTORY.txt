@@ -353,6 +353,77 @@ lines remain in order. Generation counts alone cannot score the additions.
 See results/v1-omission-generation.csv for the per-visit counts.
 
 
+10. TWO FRESH REVIEWS OF ALL SIX METHODS
+
+Which prompt should start the omission check? We tested both on the same
+57 simulated visits. Across the six methods there were 342 drafts, or 282
+distinct complete notes after counting identical drafts once per visit.
+Mistral Large 4 (high) and GLM 5.3 (max) independently reviewed each note
+against its diarized transcript and the 1,686 key facts from the first
+audit. Of those facts, 504 concerned the care plan. Note letters were
+shuffled separately for each reviewer. All 114 visit reviews were verified.
+
+                               Key facts     Plan facts    Unsupported  Mean
+                               correct       correct       claims       words
+  Original                     1309  77.6%    403  80.0%       106      262.8
+  Revised v1                   1294  76.7%    405  80.4%        65      235.5
+  Revised v2                   1324  78.5%    380  75.4%        55      260.3
+  Original + self-check        1312  77.8%    404  80.2%       106      262.4
+  Original + omission check    1383  82.0%    448  88.9%       125      323.1
+  Revised v1 + omission check  1320  78.3%    429  85.1%       103      280.2
+
+Adding the omission check to v1 recovered 26 more key facts in total,
+including 24 more plan facts. It also produced 38 more unsupported claims
+and added about 45 words per note. Key-fact accuracy rose by 1.54 percentage
+points (paired 95% interval +0.53 to +2.57). Plan accuracy rose by 4.76
+points (+1.84 to +7.72). Unsupported claims rose by 0.67 per visit
+(+0.44 to +0.91). On individual visits, the panel rated more key facts
+correct in 21, the same number in 28, and fewer in 8. The panel scored
+whole notes, so a changed rating need not mean an original line was removed.
+
+Compared with the original draft alone, v1 plus the omission check captured
+26 more plan facts (+5.16 points, +1.70 to +8.56). The difference in all
+key facts was smaller (+0.65 points, -1.20 to +2.51). Unsupported claims
+were similar (103 versus 106, a difference of -0.05 per visit,
+-0.54 to +0.42).
+
+Starting the omission check from the original draft gave the most complete
+notes. They captured 63 more key facts and 19 more plan facts than starting
+from v1. For v1 minus original, both with the omission check, the difference
+was -3.74 points for all facts (-5.59 to -1.91) and -3.77 for plan facts
+(-7.69 to 0.00). Starting from v1 shortened the average note by 43 words.
+It yielded 22 fewer unsupported claims, though the interval for that
+difference included zero (-0.39 per visit, -0.84 to +0.05).
+
+On the earlier 35-visit subset, the original plus omission check retained
+823/1,018 key facts (80.8%) and 270/302 plan facts (89.4%). Revised v1 plus
+the check retained 782 (76.8%) and 256 (84.8%), respectively. Revised v1
+alone retained 772 (75.8%) and 245 (81.1%). The gain from adding the check
+to v1 was smaller here and both accuracy intervals included zero. The team
+had seen earlier results on these 35 visits before selecting the combined
+method, so this comparison is exploratory.
+
+Across 8,371 distinct note/fact judgments, Mistral and GLM agreed on 7,886
+(94.2%). Claude's earlier vote supplied a majority for 404 more. Its vote
+applied only if the complete note was identical to one it had reviewed.
+Codex adjudicated the remaining 81 from the transcript: 65 disagreements
+on new note texts and 16 three-way splits on earlier notes. For unsupported
+claims, flags had to match in meaning as well as note line. Codex matched
+flags and resolved outstanding decisions under the published protocol.
+
+Eleven visit reviews finished in Vibe and 103 through the direct API.
+Some reviews needed separate requests per note or fact group. Reviewers
+could recognize an expanded draft from its shared text. They used the same
+fixed fact list and automatic transcript, which can themselves omit details
+or contain errors. No clinician scored the notes. The intervals resample
+visits and do not measure uncertainty about reviewer accuracy or clinical
+safety.
+
+Per-visit counts are in results/all57-panel-audit.csv. The full paired
+comparisons and the earlier subset are in results/all57-panel-audit-summary.txt.
+The review and adjudication rules are in panel-method.txt.
+
+
 WHO DID WHAT
 
 The project author chose the task, data, models and settings, wrote the
@@ -362,4 +433,6 @@ the author's direction, and the blind reviewers were Claude agents. The item
 scores in section 3 are model-assisted judgments. None of the scores in this
 file come from a practising clinician.
 
-Codex ran and verified the v1 omission-check experiment in section 9.
+Codex ran and verified the v1 omission-check experiment in section 9 and
+assembled the panel in section 10. Mistral and GLM provided the two fresh
+reviews. Codex resolved outstanding votes and verified the aggregate results.
