@@ -100,3 +100,14 @@ were divided across two session credentials, 51 and 50 ballots. Database
 assignments keep each visit/model pair on one credential. Parallel calls
 are subject to the provider's measured per-model rate limits and the
 provider-enforced spending limit. Credentials are never published.
+
+If a whole-visit API ballot exhausts its retries, recover it note by note.
+Use the earliest complete, structurally valid judgment for each anonymous
+note from that same reviewer's completed responses. This choice uses file
+order and structural validity, independently of the score. Remove duplicate
+copies of an ID within the same status, and re-anchor a verbatim quote only
+when it appears on exactly one note line. A missing or conflicting vote
+requires review. For remaining notes, send that reviewer the complete
+transcript, the fixed fact list and one complete anonymous note per request.
+It returns one explicit status per fact ID and cites each unsupported claim.
+The accepted receipt lists the source response for each note.

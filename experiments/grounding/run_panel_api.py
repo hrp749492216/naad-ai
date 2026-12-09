@@ -62,14 +62,15 @@ class Budget:
         while True:
             with self.lock, self.db:
                 self.db.execute("BEGIN IMMEDIATE")
-                settled,active=self.db.execute("""SELECT
+                settled,active,measured=self.db.execute("""SELECT
                     COALESCE(SUM(CASE WHEN state!='reserved' THEN COALESCE(cost,reserve) ELSE 0 END),0),
-                    COALESCE(SUM(CASE WHEN state='reserved' THEN reserve ELSE 0 END),0) FROM calls WHERE key_slot=?""",(self.key_slot,)).fetchone()
+                    COALESCE(SUM(CASE WHEN state='reserved' THEN reserve ELSE 0 END),0),
+                    COALESCE(SUM(cost),0) FROM calls WHERE key_slot=?""",(self.key_slot,)).fetchone()
                 provider_limit=self.provider_limit
                 if self.policy_path.is_file():
                     policy=read(self.policy_path)
                     provider_limit=provider_limit or policy.get("provider_enforces_dollar_limit") is True or policy.get("inflight_overage_authorized") is True
-                if provider_limit and settled>=self.cap:
+                if provider_limit and measured>=self.cap:
                     return None
                 if not provider_limit and settled+maximum>self.cap:
                     return None
@@ -176,7 +177,7 @@ def review(root, reviewer, visit, token, budget):
                   "request_sha":sha(json.dumps(req,sort_keys=True)),"ledger_id":num}
         write(receipt/f"api-{num}.json",artifact)
         try:
-            if choice["finish_reason"]!="stop":raise ValueError("completion truncated or incomplete")
+            if choice["finish_reason"]!="stop":raise ValueError(f"provider finish reason {choice['finish_reason']}")
             candidate=json.loads(answer)
             # Atomic publication of the accepted receipt follows validation.
             write(folder/"votes.json",candidate)

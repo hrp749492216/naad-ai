@@ -60,6 +60,10 @@ def build(data, out, prior, destination):
 def validate(folder):
     packet = read(folder / "packet.json")
     ballot = read(folder / "votes.json")
+    return validate_ballot(packet, ballot)
+
+
+def validate_ballot(packet, ballot):
     assert ballot["visit"] == packet["visit"]
     assert set(ballot["notes"]) == set(packet["notes"]), "missing or extra notes"
     ids = sorted(int(f["id"]) for f in packet["facts"])
